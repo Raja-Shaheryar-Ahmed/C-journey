@@ -108,7 +108,7 @@ Task 5 uses `math.h`, so on Linux/macOS compile it with the math library:
 gcc Task_05.c -o Task_05 -lm
 ```
 
-`Task_06.C` has a capital `.C` extension, so on Linux/macOS tell GCC it is C code:
+[`Task_06.C`](Task_06.C) has a capital `.C` extension, so on Linux/macOS tell GCC it is C code:
 
 ```bash
 gcc -x c Task_06.C -o Task_06

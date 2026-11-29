@@ -2,7 +2,7 @@
 
 Print `k` diamonds of size `n` next to each other. The border of each row uses that row's level number, and the middle row and middle column inside the diamond are drawn with `+`.
 
-**File:** `number_diamond_pattern.c`
+**File:** [`number_diamond_pattern.c`](number_diamond_pattern.c)
 
 ## Input
 

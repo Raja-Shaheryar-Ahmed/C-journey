@@ -2,7 +2,7 @@
 
 Print the 3n+1 sequence of a number with its step count and peak. Then, for a range, find the starting number with the longest chain and the one reaching the highest value.
 
-**File:** `collatz_sequence_analyzer.c`
+**File:** [`collatz_sequence_analyzer.c`](collatz_sequence_analyzer.c)
 
 ## Input
 

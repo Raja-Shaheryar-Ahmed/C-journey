@@ -1,5 +1,7 @@
 # 🧠 C Programming Quiz
 
+**Code:** [`main.c`](main.c)
+
 A terminal quiz with **8 multiple-choice questions** on C basics (operators, loops, functions, arrays and pointers). It scores your answers and shows a summary of what you got right and wrong.
 
 ## ✨ Features

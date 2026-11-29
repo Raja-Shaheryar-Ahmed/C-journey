@@ -6,18 +6,18 @@ Storing many values of the same type under one name. Arrays are read and process
 
 | File | Description | Concept Used |
 |---|---|---|
-| `array_sum_average.c` | Finds the sum and average of the elements. | Running total, `float` cast |
-| `find_largest_smallest.c` | Finds the largest and smallest element. | Comparing with the best so far |
-| `linear_search.c` | Searches for a number and reports its index. | `break` on first match |
-| `reverse_array.c` | Reverses the array in place. | Swapping `arr[i]` and `arr[n-1-i]` |
-| `sort_ascending_bubble.c` | Sorts the array in ascending order. | Bubble sort, nested loops |
-| `count_even_odd.c` | Counts even and odd numbers. | `%` |
-| `second_largest.c` | Finds the second largest distinct value. | Tracking two values |
-| `remove_duplicates_print_unique.c` | Prints each value only once. | Nested loops |
-| `merge_two_sorted_arrays.c` | Merges two sorted arrays into one sorted array. | Three indexes |
-| `rotate_array_by_k.c` | Rotates the array to the right by `k` places. | `(i + k) % n` |
-| `frequency_of_digits.c` | Counts how many times each digit 0-9 appears in a number. | Counter array |
-| `binary_search.c` | Searches a sorted array by halving the range. | `low`, `mid`, `high` |
+| [`array_sum_average.c`](array_sum_average.c) | Finds the sum and average of the elements. | Running total, `float` cast |
+| [`find_largest_smallest.c`](find_largest_smallest.c) | Finds the largest and smallest element. | Comparing with the best so far |
+| [`linear_search.c`](linear_search.c) | Searches for a number and reports its index. | `break` on first match |
+| [`reverse_array.c`](reverse_array.c) | Reverses the array in place. | Swapping `arr[i]` and `arr[n-1-i]` |
+| [`sort_ascending_bubble.c`](sort_ascending_bubble.c) | Sorts the array in ascending order. | Bubble sort, nested loops |
+| [`count_even_odd.c`](count_even_odd.c) | Counts even and odd numbers. | `%` |
+| [`second_largest.c`](second_largest.c) | Finds the second largest distinct value. | Tracking two values |
+| [`remove_duplicates_print_unique.c`](remove_duplicates_print_unique.c) | Prints each value only once. | Nested loops |
+| [`merge_two_sorted_arrays.c`](merge_two_sorted_arrays.c) | Merges two sorted arrays into one sorted array. | Three indexes |
+| [`rotate_array_by_k.c`](rotate_array_by_k.c) | Rotates the array to the right by `k` places. | `(i + k) % n` |
+| [`frequency_of_digits.c`](frequency_of_digits.c) | Counts how many times each digit 0-9 appears in a number. | Counter array |
+| [`binary_search.c`](binary_search.c) | Searches a sorted array by halving the range. | `low`, `mid`, `high` |
 
 ## 🧠 Program Details
 
@@ -200,8 +200,8 @@ Digit frequencies:
 
 - Array size must be between 1 and 100. Anything else prints an error and the program stops.
 - If a non-number is typed where a number is expected, the program prints `Invalid input.` and stops.
-- `binary_search.c` and `merge_two_sorted_arrays.c` reject input that is not in ascending order.
-- `rotate_array_by_k.c` needs `k` to be 0 or more, and `frequency_of_digits.c` needs a number that is 0 or more.
+- [`binary_search.c`](binary_search.c) and [`merge_two_sorted_arrays.c`](merge_two_sorted_arrays.c) reject input that is not in ascending order.
+- [`rotate_array_by_k.c`](rotate_array_by_k.c) needs `k` to be 0 or more, and [`frequency_of_digits.c`](frequency_of_digits.c) needs a number that is 0 or more.
 - Values are stored in `int`, so very large numbers or sums can overflow.
 
 ## 🛠️ Requirements

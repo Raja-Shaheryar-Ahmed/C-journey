@@ -2,7 +2,7 @@
 
 Take a 4-digit number whose digits are not all the same. Arrange its digits into the biggest and smallest numbers, subtract, and repeat until the result is 6174. Then run the routine for every valid number from 1000 to 9999 and report the maximum steps, the smallest number needing that many, how many numbers need it, and the total of all step counts.
 
-**File:** `kaprekar_routine_6174.c`
+**File:** [`kaprekar_routine_6174.c`](kaprekar_routine_6174.c)
 
 ## Input
 

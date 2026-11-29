@@ -2,7 +2,7 @@
 
 Convert `n` to a given base and say whether the result is a palindrome. Then list the numbers up to `N` that are palindromes in both base 10 and base 2, and find which base from 2 to 9 gives the most palindromes in that range.
 
-**File:** `base_conversion_palindromes.c`
+**File:** [`base_conversion_palindromes.c`](base_conversion_palindromes.c)
 
 ## Input
 

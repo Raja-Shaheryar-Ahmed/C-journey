@@ -1,5 +1,7 @@
 # ⌨️ Mini Command Interpreter
 
+**Code:** [`main.c`](main.c)
+
 A tiny calculator where you **type the name of the operation** (`add`, `divide`, `power` ...) and then two numbers. Instead of a long `if / else` chain, the program stores its operations in a table of **function pointers**.
 
 ## ✨ Features

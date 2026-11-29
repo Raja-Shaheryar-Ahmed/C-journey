@@ -6,16 +6,16 @@ Repeating work with `for` and `while` loops. Most programs here take an integer 
 
 | File | Description | Loop Used |
 |---|---|---|
-| `alternate_sign_sum.c` | Calculates 1 - 2 + 3 - 4 + ... up to `n`. | `for` |
-| `count_digits.c` | Counts how many digits a number has. | `while` |
-| `factorial_calculator.c` | Calculates the factorial of a number. | `for` |
-| `fibonacci_series.c` | Prints the first `n` Fibonacci numbers. | `for` |
-| `max_digit.c` | Finds the largest digit in a number. | `while` |
-| `palindrome_number.c` | Checks whether a number reads the same forwards and backwards. | `while` |
-| `print_factorial_series.c` | Prints 1!, 2!, 3! ... up to `n!`. | `for` |
-| `reverse_and_sum.c` | Prints the digits in reverse and their sum. | `while` |
-| `reverse_number.c` | Prints the digits of a number in reverse order. | `while` |
-| `sum_of_digits.c` | Adds up all the digits of a number. | `while` |
+| [`alternate_sign_sum.c`](alternate_sign_sum.c) | Calculates 1 - 2 + 3 - 4 + ... up to `n`. | `for` |
+| [`count_digits.c`](count_digits.c) | Counts how many digits a number has. | `while` |
+| [`factorial_calculator.c`](factorial_calculator.c) | Calculates the factorial of a number. | `for` |
+| [`fibonacci_series.c`](fibonacci_series.c) | Prints the first `n` Fibonacci numbers. | `for` |
+| [`max_digit.c`](max_digit.c) | Finds the largest digit in a number. | `while` |
+| [`palindrome_number.c`](palindrome_number.c) | Checks whether a number reads the same forwards and backwards. | `while` |
+| [`print_factorial_series.c`](print_factorial_series.c) | Prints 1!, 2!, 3! ... up to `n!`. | `for` |
+| [`reverse_and_sum.c`](reverse_and_sum.c) | Prints the digits in reverse and their sum. | `while` |
+| [`reverse_number.c`](reverse_number.c) | Prints the digits of a number in reverse order. | `while` |
+| [`sum_of_digits.c`](sum_of_digits.c) | Adds up all the digits of a number. | `while` |
 
 ## 🧠 Program Details
 
@@ -158,7 +158,7 @@ Enter any integer number : 123
 
 ## ⚠️ Input Notes
 
-- The digit programs only work for positive integers. For `0` or negative numbers, the `while (n > 0)` loop doesn't run (only `count_digits.c` handles `0` as a special case).
+- The digit programs only work for positive integers. For `0` or negative numbers, the `while (n > 0)` loop doesn't run (only [`count_digits.c`](count_digits.c) handles `0` as a special case).
 - Factorial values overflow `int` after `12!`.
 
 ## 🛠️ Requirements

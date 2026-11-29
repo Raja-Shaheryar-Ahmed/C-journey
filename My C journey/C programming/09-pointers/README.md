@@ -6,14 +6,14 @@ Working with addresses instead of copies. A pointer stores the address of anothe
 
 | File | Description | Concept Used |
 |---|---|---|
-| `pointer_basics.c` | Prints a value, its address, and changes it through a pointer. | `&`, `*` |
-| `swap_with_pointers.c` | Swaps two numbers using a function. | Pass by reference |
-| `pointer_arithmetic_on_array.c` | Prints array elements using `*(ptr + i)` and `ptr++`. | Pointer arithmetic |
-| `min_max_via_pointers.c` | One function gives back both the smallest and largest value. | Pointer parameters |
-| `array_sum_with_pointer.c` | Adds up an array without using `arr[i]`. | `*(ptr + i)` |
-| `reverse_array_with_pointers.c` | Reverses an array in place using two pointers. | Two-pointer swap |
-| `pointer_to_pointer.c` | Changes a variable through a pointer to a pointer. | `int **` |
-| `increment_all_via_function.c` | Adds a value to every element inside a function. | Array as pointer |
+| [`pointer_basics.c`](pointer_basics.c) | Prints a value, its address, and changes it through a pointer. | `&`, `*` |
+| [`swap_with_pointers.c`](swap_with_pointers.c) | Swaps two numbers using a function. | Pass by reference |
+| [`pointer_arithmetic_on_array.c`](pointer_arithmetic_on_array.c) | Prints array elements using `*(ptr + i)` and `ptr++`. | Pointer arithmetic |
+| [`min_max_via_pointers.c`](min_max_via_pointers.c) | One function gives back both the smallest and largest value. | Pointer parameters |
+| [`array_sum_with_pointer.c`](array_sum_with_pointer.c) | Adds up an array without using `arr[i]`. | `*(ptr + i)` |
+| [`reverse_array_with_pointers.c`](reverse_array_with_pointers.c) | Reverses an array in place using two pointers. | Two-pointer swap |
+| [`pointer_to_pointer.c`](pointer_to_pointer.c) | Changes a variable through a pointer to a pointer. | `int **` |
+| [`increment_all_via_function.c`](increment_all_via_function.c) | Adds a value to every element inside a function. | Array as pointer |
 
 ## 🧠 Program Details
 
@@ -136,7 +136,7 @@ Array after increment: 6 7 8 9
 
 - Array size must be between 1 and 100. Anything else prints an error and the program stops.
 - If a non-number is typed where a number is expected, the program prints `Invalid input.` and stops.
-- Printed addresses (`pointer_basics.c`) change from run to run.
+- Printed addresses ([`pointer_basics.c`](pointer_basics.c)) change from run to run.
 
 ## 🛠️ Requirements
 

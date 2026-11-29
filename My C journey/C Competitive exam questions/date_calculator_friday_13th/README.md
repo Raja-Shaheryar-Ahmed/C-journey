@@ -2,7 +2,7 @@
 
 Read a date between 1900 and 2100, print its weekday, add `k` days, and report the new date, its weekday and how many Friday the 13ths were passed on the way.
 
-**File:** `date_calculator_friday_13th.c`
+**File:** [`date_calculator_friday_13th.c`](date_calculator_friday_13th.c)
 
 ## Input
 

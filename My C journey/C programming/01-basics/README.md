@@ -6,8 +6,8 @@ The very first step of the journey: printing output and working with simple vari
 
 | File | Description |
 |---|---|
-| `hello_world.c` | The classic first program. Prints `Hello, World!` to the screen. |
-| `variables_and_output.c` | Declares an `int`, a `float`, and a `char`, then prints each one using format specifiers. |
+| [`hello_world.c`](hello_world.c) | The classic first program. Prints `Hello, World!` to the screen. |
+| [`variables_and_output.c`](variables_and_output.c) | Declares an `int`, a `float`, and a `char`, then prints each one using format specifiers. |
 
 ## 🧠 Program Details
 

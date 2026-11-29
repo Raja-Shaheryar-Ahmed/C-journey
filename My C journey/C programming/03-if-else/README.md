@@ -6,21 +6,21 @@ Decision making in C using `if`, `else if`, and `else`, along with nested condit
 
 | File | Description | Concepts |
 |---|---|---|
-| `even_odd.c` | Tells whether an integer is even or odd. | `if-else`, `%` |
-| `positive_negative.c` | Tells whether a number is positive, negative, or zero. | `else if` |
-| `largest_of_three.c` | Finds the largest of three numbers. | `&&`, `>=` |
-| `leap_year.c` | Checks whether a year is a leap year. | `&&`, `\|\|` |
-| `age_group.c` | Classifies an age as child, teenager, adult, or senior. | `else if` ladder |
-| `grade_evaluator.c` | Converts a percentage into a grade (A+ to F) with a remark. | `else if` ladder |
-| `calculator.c` | A calculator for `+`, `-`, `*`, `/` with division-by-zero protection. | `char` input, nested `if` |
-| `vowel_consonant.c` | Checks whether a letter is a vowel or consonant. | `ctype.h`, `isalpha`, `tolower` |
-| `triangle_classifier.c` | Validates three sides and classifies the triangle. | `&&`, `\|\|` |
-| `coordinate_quadrant.c` | Finds where a point lies: origin, axis, or quadrant. | nested `if` |
-| `ticket_pricing.c` | Calculates a ticket price from age and a weekend surcharge. | `else if`, multiple checks |
-| `online_shopping_discount.c` | Applies discounts, shipping fees, and a Prime perk to a cart total. | nested `if` |
-| `atm_withdrawal.c` | Verifies a PIN, then checks amount, balance, and daily limit. | deeply nested `if` |
-| `scholarship_eligibility.c` | Decides scholarship level from score, income, and attendance. | deeply nested `if` |
-| `blood_donation_eligibility.c` | Screens a blood donor on age, weight, hemoglobin level, and recent illness. | `&&`, nested `if` |
+| [`even_odd.c`](even_odd.c) | Tells whether an integer is even or odd. | `if-else`, `%` |
+| [`positive_negative.c`](positive_negative.c) | Tells whether a number is positive, negative, or zero. | `else if` |
+| [`largest_of_three.c`](largest_of_three.c) | Finds the largest of three numbers. | `&&`, `>=` |
+| [`leap_year.c`](leap_year.c) | Checks whether a year is a leap year. | `&&`, `\|\|` |
+| [`age_group.c`](age_group.c) | Classifies an age as child, teenager, adult, or senior. | `else if` ladder |
+| [`grade_evaluator.c`](grade_evaluator.c) | Converts a percentage into a grade (A+ to F) with a remark. | `else if` ladder |
+| [`calculator.c`](calculator.c) | A calculator for `+`, `-`, `*`, `/` with division-by-zero protection. | `char` input, nested `if` |
+| [`vowel_consonant.c`](vowel_consonant.c) | Checks whether a letter is a vowel or consonant. | `ctype.h`, `isalpha`, `tolower` |
+| [`triangle_classifier.c`](triangle_classifier.c) | Validates three sides and classifies the triangle. | `&&`, `\|\|` |
+| [`coordinate_quadrant.c`](coordinate_quadrant.c) | Finds where a point lies: origin, axis, or quadrant. | nested `if` |
+| [`ticket_pricing.c`](ticket_pricing.c) | Calculates a ticket price from age and a weekend surcharge. | `else if`, multiple checks |
+| [`online_shopping_discount.c`](online_shopping_discount.c) | Applies discounts, shipping fees, and a Prime perk to a cart total. | nested `if` |
+| [`atm_withdrawal.c`](atm_withdrawal.c) | Verifies a PIN, then checks amount, balance, and daily limit. | deeply nested `if` |
+| [`scholarship_eligibility.c`](scholarship_eligibility.c) | Decides scholarship level from score, income, and attendance. | deeply nested `if` |
+| [`blood_donation_eligibility.c`](blood_donation_eligibility.c) | Screens a blood donor on age, weight, hemoglobin level, and recent illness. | `&&`, nested `if` |
 
 ## 🧠 Program Details
 

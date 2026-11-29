@@ -2,7 +2,7 @@
 
 Check whether three sides form a triangle, classify it by sides and angles, and print its perimeter and area. Then list the integer right triangles with perimeter up to a limit and count all triangles.
 
-**File:** `triangle_analyzer.c`
+**File:** [`triangle_analyzer.c`](triangle_analyzer.c)
 
 ## Input
 

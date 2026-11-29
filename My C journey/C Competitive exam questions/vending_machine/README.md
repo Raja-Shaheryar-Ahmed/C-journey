@@ -2,7 +2,7 @@
 
 Simulate a vending machine with three items and a limited cash stock. It accepts Rs 10, 20, 50 and 100, returns change when possible and refunds otherwise. A stock report shows items and cash.
 
-**File:** `vending_machine.c`
+**File:** [`vending_machine.c`](vending_machine.c)
 
 ## Input
 

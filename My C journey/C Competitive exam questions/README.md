@@ -6,19 +6,19 @@ Programs from competitive-style exam questions, written in **C**. This folder is
 
 | File | Description |
 |---|---|
-| `Print_Hello_world_any_input.c` | Reads any single word from the user and always prints `Hello, World!`, no matter what was entered. |
-| `even_split_check.c` | Can a melon of weight `w` be cut into two positive even-weight parts? (Easy) |
-| `digit_root.c` | Add the digits of a number again and again until one digit is left. (Easy) |
-| `sum_of_multiples_of_3_or_5.c` | Sum of all numbers from 1 to `n` divisible by 3 or 5. (Easy) |
-| `perfect_square_check_without_sqrt.c` | Decide if a number is a perfect square without using `sqrt`. (Easy) |
-| `minimum_coins_greedy.c` | Fewest coins needed to pay an amount with fixed denominations. (Medium) |
-| `armstrong_number_check.c` | Check whether digits raised to the digit count add up to the number. (Medium) |
-| `reverse_and_check_palindrome.c` | Reverse an integer (negatives allowed) and tell if it is a palindrome. (Medium) |
-| `collatz_steps_counter.c` | Count the steps of the 3n+1 process and track the highest value reached. (Medium) |
-| `gcd_of_array.c` | GCD of a list of integers, including zeros and negatives. (Medium) |
-| `count_primes_up_to_n.c` | Count the primes up to `n` using a sieve. (Harder) |
-| `array_pair_with_given_sum.c` | Count index pairs whose values add up to a target. (Harder) |
-| `longest_equal_run_in_array.c` | Length and value of the longest block of equal neighbours. (Harder) |
+| [`Print_Hello_world_any_input.c`](Print_Hello_world_any_input.c) | Reads any single word from the user and always prints `Hello, World!`, no matter what was entered. |
+| [`even_split_check.c`](even_split_check.c) | Can a melon of weight `w` be cut into two positive even-weight parts? (Easy) |
+| [`digit_root.c`](digit_root.c) | Add the digits of a number again and again until one digit is left. (Easy) |
+| [`sum_of_multiples_of_3_or_5.c`](sum_of_multiples_of_3_or_5.c) | Sum of all numbers from 1 to `n` divisible by 3 or 5. (Easy) |
+| [`perfect_square_check_without_sqrt.c`](perfect_square_check_without_sqrt.c) | Decide if a number is a perfect square without using `sqrt`. (Easy) |
+| [`minimum_coins_greedy.c`](minimum_coins_greedy.c) | Fewest coins needed to pay an amount with fixed denominations. (Medium) |
+| [`armstrong_number_check.c`](armstrong_number_check.c) | Check whether digits raised to the digit count add up to the number. (Medium) |
+| [`reverse_and_check_palindrome.c`](reverse_and_check_palindrome.c) | Reverse an integer (negatives allowed) and tell if it is a palindrome. (Medium) |
+| [`collatz_steps_counter.c`](collatz_steps_counter.c) | Count the steps of the 3n+1 process and track the highest value reached. (Medium) |
+| [`gcd_of_array.c`](gcd_of_array.c) | GCD of a list of integers, including zeros and negatives. (Medium) |
+| [`count_primes_up_to_n.c`](count_primes_up_to_n.c) | Count the primes up to `n` using a sieve. (Harder) |
+| [`array_pair_with_given_sum.c`](array_pair_with_given_sum.c) | Count index pairs whose values add up to a target. (Harder) |
+| [`longest_equal_run_in_array.c`](longest_equal_run_in_array.c) | Length and value of the longest block of equal neighbours. (Harder) |
 
 ## 🧩 Multi-Function Problems
 

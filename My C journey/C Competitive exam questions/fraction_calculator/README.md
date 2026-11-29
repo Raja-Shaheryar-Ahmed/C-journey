@@ -2,7 +2,7 @@
 
 Build a calculator for fractions that repeats a menu until the user exits. Results are shown in lowest terms and also as mixed numbers.
 
-**File:** `fraction_calculator.c`
+**File:** [`fraction_calculator.c`](fraction_calculator.c)
 
 ## Input
 

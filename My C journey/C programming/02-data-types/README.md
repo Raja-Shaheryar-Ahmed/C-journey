@@ -6,16 +6,16 @@ Everything about how C stores data: basic types, sizes and limits, constants, en
 
 | File | Description |
 |---|---|
-| `basic_types.c` | Prints an `int`, `float`, `double`, and `char` side by side. |
-| `boolean_type.c` | Uses `bool` from `<stdbool.h>` and shows that `true` is `1` and `false` is `0`. |
-| `char_and_ascii.c` | Shows that a `char` is also a number (its ASCII value) and does arithmetic on it. |
-| `constants_and_literals.c` | Defines constants with `#define` and `const`. |
-| `enums_and_typedef.c` | Creates a custom type with `typedef` and a list of named values with `enum`. |
-| `explicit_type_casting.c` | Shows how an explicit cast fixes integer division. |
-| `float_double_precision.c` | Compares how many decimal digits `float` and `double` can hold. |
-| `implicit_type_casting.c` | Shows C automatically converting `int` to `float` in an expression. |
-| `integer_modifiers.c` | Uses `short`, `long`, `long long`, and `unsigned` integers. |
-| `type_limits.c` | Prints the minimum and maximum values of types using `<limits.h>` and `<float.h>`. |
+| [`basic_types.c`](basic_types.c) | Prints an `int`, `float`, `double`, and `char` side by side. |
+| [`boolean_type.c`](boolean_type.c) | Uses `bool` from `<stdbool.h>` and shows that `true` is `1` and `false` is `0`. |
+| [`char_and_ascii.c`](char_and_ascii.c) | Shows that a `char` is also a number (its ASCII value) and does arithmetic on it. |
+| [`constants_and_literals.c`](constants_and_literals.c) | Defines constants with `#define` and `const`. |
+| [`enums_and_typedef.c`](enums_and_typedef.c) | Creates a custom type with `typedef` and a list of named values with `enum`. |
+| [`explicit_type_casting.c`](explicit_type_casting.c) | Shows how an explicit cast fixes integer division. |
+| [`float_double_precision.c`](float_double_precision.c) | Compares how many decimal digits `float` and `double` can hold. |
+| [`implicit_type_casting.c`](implicit_type_casting.c) | Shows C automatically converting `int` to `float` in an expression. |
+| [`integer_modifiers.c`](integer_modifiers.c) | Uses `short`, `long`, `long long`, and `unsigned` integers. |
+| [`type_limits.c`](type_limits.c) | Prints the minimum and maximum values of types using `<limits.h>` and `<float.h>`. |
 
 ## 🧠 Program Details
 

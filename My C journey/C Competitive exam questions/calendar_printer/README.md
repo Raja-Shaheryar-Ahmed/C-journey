@@ -2,7 +2,7 @@
 
 Print the calendar of a month with Monday as the first column and mark a Friday the 13th with `*`. Then report that year's Friday the 13ths, months starting on a Sunday and the longest gap between two Friday the 13ths within the year.
 
-**File:** `calendar_printer.c`
+**File:** [`calendar_printer.c`](calendar_printer.c)
 
 ## Input
 

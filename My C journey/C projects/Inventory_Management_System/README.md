@@ -1,5 +1,7 @@
 # 📦 Inventory Management System
 
+**Code:** [`main.c`](main.c)
+
 A menu-driven shop inventory program in C. It stores product IDs, names, quantities and prices, and helps you add, search, update, delete and value your stock, with a **low-stock warning**.
 
 ## ✨ Features

@@ -6,34 +6,34 @@ Pattern printing with loops inside loops. The **outer loop** controls the rows, 
 
 | File | Pattern | Input |
 |---|---|---|
-| `print_rectangle.c` | Solid rectangle of stars | rows, columns |
-| `hollow_rectangle.c` | Rectangle with only the border | rows, columns |
-| `right_triangle.c` | Star triangle growing downwards | `n` |
-| `right_aligned_star.c` | Star triangle aligned to the right | `n` |
-| `inverted_right_triangle.c` | Star triangle shrinking downwards (loops count down) | `n` |
-| `inverted_triangle_alt.c` | Same inverted triangle, using the formula `n + 1 - i` | `n` |
-| `inverted_triangle_alt_02.c` | Same inverted triangle, using a shrinking variable | `n` |
-| `pyramid_star.c` | Centered star pyramid | `n` |
-| `star_diamond.c` | Diamond made of stars (pyramid + inverted pyramid) | `n` |
-| `number_grid.c` | `n × n` grid of numbers | `n` |
-| `number_triangle.c` | Triangle of numbers 1 to `i` in each row | `n` |
-| `inverted_number_triangle.c` | Inverted number triangle (loops count down) | `n` |
-| `inverted_number_triangle_alt.c` | Same inverted number triangle, using `n + 1 - i` | `n` |
-| `floyds_triangle.c` | Floyd's triangle: 1, 2, 3, ... continuing across rows | `n` |
-| `odd_triangle.c` | Odd-number triangle using the formula `2 * j - 1` | `n` |
-| `odd_triangle_alt.c` | Same odd-number triangle, using a variable that resets each row | `n` |
-| `odd_floyds_triangle.c` | Floyd's triangle that continues with odd numbers | `n` |
-| `binary_triangle.c` | Triangle of alternating 1s and 0s | `n` |
-| `number_pyramid.c` | Centered pyramid of numbers (1 to `2i - 1`) | `n` |
-| `number_sequence_pattern.c` | Centered pyramid where each row counts up twice (`1..i`, then `1..i-1`) | `n` |
-| `alphabet_grid_variable.c` | `n × n` grid of letters | `n` |
-| `alphabet_triangle.c` | Triangle of letters A, B, C, ... | `n` |
-| `right_alphabet_triangle.c` | Letter triangle aligned to the right | `n` |
-| `alphabet_pyramid.c` | Centered pyramid of letters (A to the `2i - 1`th letter) | `n` |
-| `alphabet_sequence_pattern.c` | Centered pyramid where each row's letters count up twice | `n` |
-| `alternating_rows_triangle_alphabets_and_numbers.c` | Triangle with number rows and letter rows alternating | `n` |
-| `plus_sign_variable.c` | `+` shape made of stars | `n` (odd) |
-| `x_cross_pattern.c` | `X` shape made of stars | `n` (odd) |
+| [`print_rectangle.c`](print_rectangle.c) | Solid rectangle of stars | rows, columns |
+| [`hollow_rectangle.c`](hollow_rectangle.c) | Rectangle with only the border | rows, columns |
+| [`right_triangle.c`](right_triangle.c) | Star triangle growing downwards | `n` |
+| [`right_aligned_star.c`](right_aligned_star.c) | Star triangle aligned to the right | `n` |
+| [`inverted_right_triangle.c`](inverted_right_triangle.c) | Star triangle shrinking downwards (loops count down) | `n` |
+| [`inverted_triangle_alt.c`](inverted_triangle_alt.c) | Same inverted triangle, using the formula `n + 1 - i` | `n` |
+| [`inverted_triangle_alt_02.c`](inverted_triangle_alt_02.c) | Same inverted triangle, using a shrinking variable | `n` |
+| [`pyramid_star.c`](pyramid_star.c) | Centered star pyramid | `n` |
+| [`star_diamond.c`](star_diamond.c) | Diamond made of stars (pyramid + inverted pyramid) | `n` |
+| [`number_grid.c`](number_grid.c) | `n × n` grid of numbers | `n` |
+| [`number_triangle.c`](number_triangle.c) | Triangle of numbers 1 to `i` in each row | `n` |
+| [`inverted_number_triangle.c`](inverted_number_triangle.c) | Inverted number triangle (loops count down) | `n` |
+| [`inverted_number_triangle_alt.c`](inverted_number_triangle_alt.c) | Same inverted number triangle, using `n + 1 - i` | `n` |
+| [`floyds_triangle.c`](floyds_triangle.c) | Floyd's triangle: 1, 2, 3, ... continuing across rows | `n` |
+| [`odd_triangle.c`](odd_triangle.c) | Odd-number triangle using the formula `2 * j - 1` | `n` |
+| [`odd_triangle_alt.c`](odd_triangle_alt.c) | Same odd-number triangle, using a variable that resets each row | `n` |
+| [`odd_floyds_triangle.c`](odd_floyds_triangle.c) | Floyd's triangle that continues with odd numbers | `n` |
+| [`binary_triangle.c`](binary_triangle.c) | Triangle of alternating 1s and 0s | `n` |
+| [`number_pyramid.c`](number_pyramid.c) | Centered pyramid of numbers (1 to `2i - 1`) | `n` |
+| [`number_sequence_pattern.c`](number_sequence_pattern.c) | Centered pyramid where each row counts up twice (`1..i`, then `1..i-1`) | `n` |
+| [`alphabet_grid_variable.c`](alphabet_grid_variable.c) | `n × n` grid of letters | `n` |
+| [`alphabet_triangle.c`](alphabet_triangle.c) | Triangle of letters A, B, C, ... | `n` |
+| [`right_alphabet_triangle.c`](right_alphabet_triangle.c) | Letter triangle aligned to the right | `n` |
+| [`alphabet_pyramid.c`](alphabet_pyramid.c) | Centered pyramid of letters (A to the `2i - 1`th letter) | `n` |
+| [`alphabet_sequence_pattern.c`](alphabet_sequence_pattern.c) | Centered pyramid where each row's letters count up twice | `n` |
+| [`alternating_rows_triangle_alphabets_and_numbers.c`](alternating_rows_triangle_alphabets_and_numbers.c) | Triangle with number rows and letter rows alternating | `n` |
+| [`plus_sign_variable.c`](plus_sign_variable.c) | `+` shape made of stars | `n` (odd) |
+| [`x_cross_pattern.c`](x_cross_pattern.c) | `X` shape made of stars | `n` (odd) |
 
 ## 🧠 Program Details
 
@@ -132,9 +132,9 @@ Enter the value for n: 4
 
 | File | How it works |
 |---|---|
-| `inverted_right_triangle.c` | The outer loop counts **down** from `n` to 1, and the inner loop prints stars from `i` down to 1. |
-| `inverted_triangle_alt.c` | The outer loop counts **up**, and the inner loop runs while `j <= n + 1 - i`, so each row is shorter by one. |
-| `inverted_triangle_alt_02.c` | A separate variable `a` starts at `n` and goes down by 1 after each row (`a--`). The inner loop prints `a` stars. |
+| [`inverted_right_triangle.c`](inverted_right_triangle.c) | The outer loop counts **down** from `n` to 1, and the inner loop prints stars from `i` down to 1. |
+| [`inverted_triangle_alt.c`](inverted_triangle_alt.c) | The outer loop counts **up**, and the inner loop runs while `j <= n + 1 - i`, so each row is shorter by one. |
+| [`inverted_triangle_alt_02.c`](inverted_triangle_alt_02.c) | A separate variable `a` starts at `n` and goes down by 1 after each row (`a--`). The inner loop prints `a` stars. |
 
 **Concepts:** counting down with `i--`, deriving the row length from a formula, a shrinking variable
 
@@ -198,8 +198,8 @@ Enter the value for n: 4
 
 | File | How it works |
 |---|---|
-| `inverted_number_triangle.c` | The outer loop counts down from `n` to 1, and the inner loop prints 1 to `i`. |
-| `inverted_number_triangle_alt.c` | The outer loop counts up, and the inner loop prints 1 to `n + 1 - i`. |
+| [`inverted_number_triangle.c`](inverted_number_triangle.c) | The outer loop counts down from `n` to 1, and the inner loop prints 1 to `i`. |
+| [`inverted_number_triangle_alt.c`](inverted_number_triangle_alt.c) | The outer loop counts up, and the inner loop prints 1 to `n + 1 - i`. |
 
 #### floyds_triangle.c
 **Floyd's triangle** keeps one counter `a` that never resets, so the numbers continue from one row to the next.
@@ -330,7 +330,7 @@ ABCDEFG
 **Concepts:** pyramid shape with letters, `m` reset to `65` every row
 
 #### alphabet_sequence_pattern.c
-The letter version of `number_sequence_pattern.c`. Each row prints the letters `A` up to the `i`th letter, and then `A` up to the `(i - 1)`th letter. Two variables (`m` and `o`) both start at `65` in every row.
+The letter version of [`number_sequence_pattern.c`](number_sequence_pattern.c). Each row prints the letters `A` up to the `i`th letter, and then `A` up to the `(i - 1)`th letter. Two variables (`m` and `o`) both start at `65` in every row.
 
 ```
 Enter the value of N ---> (lines): 4
@@ -409,10 +409,10 @@ Enter n (use an odd number for a centered intersection): 5
 ## ⚠️ Notes
 
 - For letter triangles, keep `n` at 26 or less. Beyond `Z`, the ASCII values continue into other symbols.
-- For `alphabet_pyramid.c`, row `n` prints `2n - 1` letters, so keep `n` at 13 or less. For `alphabet_sequence_pattern.c`, keep `n` at 13 or less as well.
-- For `number_pyramid.c`, keep `n` at 5 or less. Row `n` prints the numbers up to `2n - 1`, and numbers above 9 have two digits, which breaks the shape. For `number_sequence_pattern.c`, keep `n` at 9 or less.
-- For `plus_sign_variable.c` and `x_cross_pattern.c`, use an **odd** `n` so the center lines up.
-- For `star_diamond.c`, `n` is the number of rows in the **upper half**. The whole diamond has `2n - 1` rows.
+- For [`alphabet_pyramid.c`](alphabet_pyramid.c), row `n` prints `2n - 1` letters, so keep `n` at 13 or less. For [`alphabet_sequence_pattern.c`](alphabet_sequence_pattern.c), keep `n` at 13 or less as well.
+- For [`number_pyramid.c`](number_pyramid.c), keep `n` at 5 or less. Row `n` prints the numbers up to `2n - 1`, and numbers above 9 have two digits, which breaks the shape. For [`number_sequence_pattern.c`](number_sequence_pattern.c), keep `n` at 9 or less.
+- For [`plus_sign_variable.c`](plus_sign_variable.c) and [`x_cross_pattern.c`](x_cross_pattern.c), use an **odd** `n` so the center lines up.
+- For [`star_diamond.c`](star_diamond.c), `n` is the number of rows in the **upper half**. The whole diamond has `2n - 1` rows.
 
 ## 🛠️ Requirements
 

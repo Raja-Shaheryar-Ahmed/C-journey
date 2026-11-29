@@ -1,5 +1,7 @@
 # 🏧 ATM Banking System
 
+**Code:** [`main.c`](main.c)
+
 A menu-driven ATM simulation in C. It checks a PIN, handles deposits and withdrawals, and keeps a mini statement of the **last 5 transactions**.
 
 ## ✨ Features

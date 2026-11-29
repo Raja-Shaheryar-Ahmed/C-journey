@@ -1,5 +1,7 @@
 # ❌⭕ Tic Tac Toe
 
+**Code:** [`main.c`](main.c)
+
 A two-player Tic Tac Toe game for the terminal. It keeps a scoreboard across rounds and lets the players start a new round as often as they like.
 
 ## ✨ Features

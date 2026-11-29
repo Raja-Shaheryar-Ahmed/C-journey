@@ -1,5 +1,7 @@
 # 📊 Student Marks Manager
 
+**Code:** [`main.c`](main.c)
+
 A menu-driven program that stores marks for up to **30 students** and gives class statistics, search, sorting and a pass/fail count.
 
 ## ✨ Features

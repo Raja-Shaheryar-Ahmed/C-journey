@@ -6,13 +6,13 @@ Choosing between many fixed options with `switch`. Each program reads a number o
 
 | File | Description | Concept Used |
 |---|---|---|
-| `simple_calculator.c` | Reads `a op b` and applies `+ - * /`. Blocks division by zero. | `switch` on a `char` |
-| `day_of_week.c` | Converts a number 1-7 into a day name. | `switch` on an `int` |
-| `grade_to_remarks.c` | Gives remarks for grades A to F (upper or lower case). | Stacked `case` labels |
-| `month_days.c` | Prints how many days a month has in a given year. | Grouped `case`, leap year check |
-| `vowel_checker_switch.c` | Tells whether a letter is a vowel or consonant. | Many `case` labels, `default` |
-| `traffic_light_action.c` | Shows what to do for a red, yellow or green light. | `switch` on a `char` |
-| `menu_driven_unit_converter.c` | Shows a menu and converts km, miles, C, F, kg, lb. | Menu with `switch` |
+| [`simple_calculator.c`](simple_calculator.c) | Reads `a op b` and applies `+ - * /`. Blocks division by zero. | `switch` on a `char` |
+| [`day_of_week.c`](day_of_week.c) | Converts a number 1-7 into a day name. | `switch` on an `int` |
+| [`grade_to_remarks.c`](grade_to_remarks.c) | Gives remarks for grades A to F (upper or lower case). | Stacked `case` labels |
+| [`month_days.c`](month_days.c) | Prints how many days a month has in a given year. | Grouped `case`, leap year check |
+| [`vowel_checker_switch.c`](vowel_checker_switch.c) | Tells whether a letter is a vowel or consonant. | Many `case` labels, `default` |
+| [`traffic_light_action.c`](traffic_light_action.c) | Shows what to do for a red, yellow or green light. | `switch` on a `char` |
+| [`menu_driven_unit_converter.c`](menu_driven_unit_converter.c) | Shows a menu and converts km, miles, C, F, kg, lb. | Menu with `switch` |
 
 ## 🧠 Program Details
 

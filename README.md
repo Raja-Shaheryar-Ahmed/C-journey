@@ -23,7 +23,7 @@ My learning journey in **C programming**, from the first `Hello, World!` to poin
 | Pointers and pass by reference | `C programming/09-pointers`, Lab 8 |
 | Arrays, searching and sorting | `C programming/10-arrays`, Lab 9 |
 | Putting it all together | `C projects`, `C Competitive exam questions` |
-| Dynamic memory (`malloc`, `realloc`, `free`) | `C projects/Dynamic_Contact_Manager`, `C projects/Dynamic_Grade_Calculator.c` |
+| Dynamic memory (`malloc`, `realloc`, `free`) | `C projects/Dynamic_Contact_Manager`, [`C projects/Dynamic_Grade_Calculator.c`](My%20C%20journey/C%20projects/Dynamic_Grade_Calculator.c) |
 | Function pointers | `C projects/Mini_Command_Interpreter` |
 
 ## 🛠️ How to Run Any Program

@@ -1,5 +1,7 @@
 # 📇 Dynamic Contact Manager
 
+**Code:** [`main.c`](main.c)
+
 A contact book whose storage **grows while the program runs**. It starts with no memory at all, asks for a block with `malloc`, doubles it with `realloc` when it becomes full, and gives it back with `free` before exiting.
 
 ## ✨ Features

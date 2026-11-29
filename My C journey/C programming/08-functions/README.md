@@ -6,15 +6,15 @@ Splitting a program into small reusable pieces. Each program declares a function
 
 | File | Description | Function Type |
 |---|---|---|
-| `even_odd_function.c` | Checks whether a number is even or odd. | Returns `int` (1 or 0) |
-| `factorial_function.c` | Calculates `n!` for 0 to 20. | Returns `long long` |
-| `prime_checker_function.c` | Checks whether a number is prime. | Returns `int` (1 or 0) |
-| `power_function.c` | Calculates `base ^ exponent` without `math.h`. | Returns `long long` |
-| `gcd_lcm_functions.c` | Finds the GCD and LCM of two numbers. | Two functions, one calls the other |
-| `fibonacci_function.c` | Prints Fibonacci terms with a loop and with recursion. | `void` and recursive `int` |
-| `digit_functions.c` | Counts, sums and reverses the digits of a number. | Three `int` functions |
-| `pattern_function.c` | Prints a star triangle of size `n`. | `void` |
-| `temperature_table_function.c` | Prints a Celsius to Fahrenheit table. | Returns `float` and `void` |
+| [`even_odd_function.c`](even_odd_function.c) | Checks whether a number is even or odd. | Returns `int` (1 or 0) |
+| [`factorial_function.c`](factorial_function.c) | Calculates `n!` for 0 to 20. | Returns `long long` |
+| [`prime_checker_function.c`](prime_checker_function.c) | Checks whether a number is prime. | Returns `int` (1 or 0) |
+| [`power_function.c`](power_function.c) | Calculates `base ^ exponent` without `math.h`. | Returns `long long` |
+| [`gcd_lcm_functions.c`](gcd_lcm_functions.c) | Finds the GCD and LCM of two numbers. | Two functions, one calls the other |
+| [`fibonacci_function.c`](fibonacci_function.c) | Prints Fibonacci terms with a loop and with recursion. | `void` and recursive `int` |
+| [`digit_functions.c`](digit_functions.c) | Counts, sums and reverses the digits of a number. | Three `int` functions |
+| [`pattern_function.c`](pattern_function.c) | Prints a star triangle of size `n`. | `void` |
+| [`temperature_table_function.c`](temperature_table_function.c) | Prints a Celsius to Fahrenheit table. | Returns `float` and `void` |
 
 ## 🧠 Program Details
 

@@ -2,7 +2,7 @@
 
 For every number in a range, use the sum of its proper divisors to classify it. Report the counts, the most abundant number and all amicable pairs with both numbers inside the range.
 
-**File:** `divisor_number_classifier.c`
+**File:** [`divisor_number_classifier.c`](divisor_number_classifier.c)
 
 ## Input
 

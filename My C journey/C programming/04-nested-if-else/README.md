@@ -6,13 +6,13 @@ Decision making where one `if` sits inside another. Each inner check only runs w
 
 | File | Description | Input |
 |---|---|---|
-| `atm_system.c` | Secure ATM: checks PIN, account status, amount, balance, and withdrawal limit in five nested levels. | User input |
-| `blood_donation.c` | Checks age first, then weight, to decide blood donation eligibility. | Fixed in code |
-| `interview.c` | Written test first, then technical interview, to decide if a candidate is hired. | Fixed in code |
-| `largest.c` | Finds the largest of three numbers using nested `if-else` (no `&&`). | Fixed in code |
-| `leap_year.c` | Leap year check using three nested levels (4, then 100, then 400). | Fixed in code |
-| `number_check.c` | Checks if a number is zero, positive, or negative, then whether it is even or odd. | Fixed in code |
-| `scholarship_system.c` | Full scholarship decision from marks, attendance, income, failed subjects, and disciplinary record. | User input |
+| [`atm_system.c`](atm_system.c) | Secure ATM: checks PIN, account status, amount, balance, and withdrawal limit in five nested levels. | User input |
+| [`blood_donation.c`](blood_donation.c) | Checks age first, then weight, to decide blood donation eligibility. | Fixed in code |
+| [`interview.c`](interview.c) | Written test first, then technical interview, to decide if a candidate is hired. | Fixed in code |
+| [`largest.c`](largest.c) | Finds the largest of three numbers using nested `if-else` (no `&&`). | Fixed in code |
+| [`leap_year.c`](leap_year.c) | Leap year check using three nested levels (4, then 100, then 400). | Fixed in code |
+| [`number_check.c`](number_check.c) | Checks if a number is zero, positive, or negative, then whether it is even or odd. | Fixed in code |
+| [`scholarship_system.c`](scholarship_system.c) | Full scholarship decision from marks, attendance, income, failed subjects, and disciplinary record. | User input |
 
 > **Fixed in code** means the values are written in the program (for example `int year = 2024;`). To test other values, change the variable and run it again.
 
