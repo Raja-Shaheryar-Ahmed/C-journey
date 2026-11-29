@@ -4,6 +4,10 @@
 *.o
 a.out
 
+# Program data files
+library.dat
+library.tmp
+
 # Editor / OS files
 .vscode/
 .idea/
