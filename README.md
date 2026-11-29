@@ -6,7 +6,7 @@ My learning journey in **C programming**, from the first `Hello, World!` to poin
 
 | Folder | What you'll find | Programs |
 |---|---|:---:|
-| [C programming](My%20C%20journey/C%20programming/) | Topic-wise practice in 10 topic folders: basics, data types, `if-else`, nested `if-else`, loops, nested loops, `switch`, functions, pointers, arrays | 108 |
+| [C programming](My%20C%20journey/C%20programming/) | Topic-wise practice in 10 topic folders: basics, data types, `if-else`, nested `if-else`, loops, nested loops, `switch`, functions, pointers, arrays | 127 |
 | [C Lab Tasks](My%20C%20journey/C%20Lab%20Tasks/) | Solved Programming Fundamentals lab tasks (Labs 2 to 9), each lab with its own README | 51 |
 | [C Competitive exam questions](My%20C%20journey/C%20Competitive%20exam%20questions/) | Exam-style problems with exact input and output formats, plus longer multi-function problems | 23 |
 | [C projects](My%20C%20journey/C%20projects/) | ATM system, Tic Tac Toe, Student Marks Manager, Quiz Game, Inventory Management, Dynamic Contact Manager, Mini Command Interpreter and a dynamic grade calculator | 8 |

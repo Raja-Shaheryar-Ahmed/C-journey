@@ -16,6 +16,23 @@ Splitting a program into small reusable pieces. Each program declares a function
 | [`pattern_function.c`](pattern_function.c) | Prints a star triangle of size `n`. | `void` |
 | [`temperature_table_function.c`](temperature_table_function.c) | Prints a Celsius to Fahrenheit table. | Returns `float` and `void` |
 
+## 🧩 Multi-Function Programs
+
+Longer programs built from several functions. The last column links to the full explanation and sample run.
+
+| File | Description | Details |
+|---|---|---|
+| [`kaprekar_routine_6174.c`](kaprekar_routine_6174.c) | Take a 4-digit number to 6174 and collect step statistics for all valid 4-digit numbers. | [Kaprekar's Routine (6174)](../../C%20Competitive%20exam%20questions/kaprekar_routine_6174/) |
+| [`number_diamond_pattern.c`](number_diamond_pattern.c) | Print 1 to 4 hollow number diamonds side by side with a plus sign inside. | [Number Diamond Pattern](../../C%20Competitive%20exam%20questions/number_diamond_pattern/) |
+| [`fraction_calculator.c`](fraction_calculator.c) | Menu-driven add, subtract, multiply, divide and compare for fractions. | [Fraction Calculator](../../C%20Competitive%20exam%20questions/fraction_calculator/) |
+| [`date_calculator_friday_13th.c`](date_calculator_friday_13th.c) | Find the weekday of a date, add days to it and count the Friday the 13ths passed. | [Date Calculator and Friday the 13th Counter](../../C%20Competitive%20exam%20questions/date_calculator_friday_13th/) |
+| [`divisor_number_classifier.c`](divisor_number_classifier.c) | Count deficient, perfect, abundant and prime numbers in a range and list amicable pairs. | [Divisor Number Classifier](../../C%20Competitive%20exam%20questions/divisor_number_classifier/) |
+| [`base_conversion_palindromes.c`](base_conversion_palindromes.c) | Convert to bases 2 to 9, find double palindromes and the base with the most palindromes. | [Base Conversion and Palindromes](../../C%20Competitive%20exam%20questions/base_conversion_palindromes/) |
+| [`triangle_analyzer.c`](triangle_analyzer.c) | Classify a triangle, find its area and count integer triangles up to a perimeter. | [Triangle Analyzer](../../C%20Competitive%20exam%20questions/triangle_analyzer/) |
+| [`vending_machine.c`](vending_machine.c) | Sell items, accept notes and give change from limited stock. | [Vending Machine Simulator](../../C%20Competitive%20exam%20questions/vending_machine/) |
+| [`collatz_sequence_analyzer.c`](collatz_sequence_analyzer.c) | Print a Collatz sequence and find the longest chain and highest peak in a range. | [Collatz Sequence Analyzer](../../C%20Competitive%20exam%20questions/collatz_sequence_analyzer/) |
+| [`calendar_printer.c`](calendar_printer.c) | Print a month calendar and summarise Friday the 13ths for the year. | [Calendar Printer and Year Summary](../../C%20Competitive%20exam%20questions/calendar_printer/) |
+
 ## 🧠 Program Details
 
 #### even_odd_function.c
