@@ -20,6 +20,23 @@ Programs from competitive-style exam questions, written in **C**. This folder is
 | `array_pair_with_given_sum.c` | Count index pairs whose values add up to a target. (Harder) |
 | `longest_equal_run_in_array.c` | Length and value of the longest block of equal neighbours. (Harder) |
 
+## 🧩 Multi-Function Problems
+
+Longer problems, each in its own folder with the code and a README.
+
+| Program | Description |
+|---|---|
+| [Kaprekar's Routine (6174)](kaprekar_routine_6174/) | Take a 4-digit number to 6174 and collect step statistics for all valid 4-digit numbers. |
+| [Number Diamond Pattern](number_diamond_pattern/) | Print 1 to 4 hollow number diamonds side by side with a plus sign inside. |
+| [Fraction Calculator](fraction_calculator/) | Menu-driven add, subtract, multiply, divide and compare for fractions. |
+| [Date Calculator and Friday the 13th Counter](date_calculator_friday_13th/) | Find the weekday of a date, add days to it and count the Friday the 13ths passed. |
+| [Divisor Number Classifier](divisor_number_classifier/) | Count deficient, perfect, abundant and prime numbers in a range and list amicable pairs. |
+| [Base Conversion and Palindromes](base_conversion_palindromes/) | Convert to bases 2 to 9, find double palindromes and the base with the most palindromes. |
+| [Triangle Analyzer](triangle_analyzer/) | Classify a triangle, find its area and count integer triangles up to a perimeter. |
+| [Vending Machine Simulator](vending_machine/) | Sell items, accept notes and give change from limited stock. |
+| [Collatz Sequence Analyzer](collatz_sequence_analyzer/) | Print a Collatz sequence and find the longest chain and highest peak in a range. |
+| [Calendar Printer and Year Summary](calendar_printer/) | Print a month calendar and summarise Friday the 13ths for the year. |
+
 ## 🧠 Print_Hello_world_any_input.c
 
 **Problem:** Take any input from the user, then print `Hello, World!`.
