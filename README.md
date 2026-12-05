@@ -7,7 +7,7 @@ My learning journey in **C programming**, from the first `Hello, World!` to poin
 | Folder | What you'll find | Programs |
 |---|---|:---:|
 | [C programming](My%20C%20journey/C%20programming/) | Topic-wise practice in 10 topic folders: basics, data types, `if-else`, nested `if-else`, loops, nested loops, `switch`, functions, pointers, arrays | 127 |
-| [C Lab Tasks](My%20C%20journey/C%20Lab%20Tasks/) | Solved Programming Fundamentals lab tasks (Labs 2 to 9), each lab with its own README | 51 |
+| [C Lab Tasks](My%20C%20journey/C%20Lab%20Tasks/) | Solved Programming Fundamentals lab tasks (Labs 2 to 11), each lab with its own README | 61 |
 | [C Competitive exam questions](My%20C%20journey/C%20Competitive%20exam%20questions/) | Exam-style problems with exact input and output formats, plus longer multi-function problems | 23 |
 | [C projects](My%20C%20journey/C%20projects/) | ATM system, Tic Tac Toe, Student Marks Manager, Quiz Game, Inventory Management, Dynamic Contact Manager, Mini Command Interpreter, Library Management System and a dynamic grade calculator | 9 |
 
@@ -19,9 +19,9 @@ My learning journey in **C programming**, from the first `Hello, World!` to poin
 | Conditional statements | `C programming/03-if-else`, `04-nested-if-else`, Lab 4 |
 | `switch` statements | `C programming/07-switch-case` |
 | Loops and patterns | `C programming/05-loops`, `06-nested-loops`, Labs 5 and 6 |
-| Functions | `C programming/08-functions`, Lab 7 |
+| Functions | `C programming/08-functions`, Labs 7 and 11 |
 | Pointers and pass by reference | `C programming/09-pointers`, Lab 8 |
-| Arrays, searching and sorting | `C programming/10-arrays`, Lab 9 |
+| Arrays, searching and sorting | `C programming/10-arrays`, Labs 9 and 10 |
 | Putting it all together | `C projects`, `C Competitive exam questions` |
 | Dynamic memory (`malloc`, `realloc`, `free`) | `C projects/Dynamic_Contact_Manager`, [`C projects/Dynamic_Grade_Calculator`](My%20C%20journey/C%20projects/Dynamic_Grade_Calculator/) |
 | Structures and file handling | [`C projects/Library_Management_System`](My%20C%20journey/C%20projects/Library_Management_System/) |
