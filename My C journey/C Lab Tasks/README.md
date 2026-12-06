@@ -15,9 +15,10 @@ Solved lab tasks from the **Programming Fundamentals** course, BS Artificial Int
 | Lab 8 | Pointers, pass by reference, multiple results through pointer parameters | 6 | [Programming Fundamental Lab 8](Programming%20Fundamental%20Lab%208/) |
 | Lab 9 | 1D arrays, searching, min/max, shifting, duplicate detection, sorting | 6 | [Programming Fundamental Lab 9](Programming%20Fundamental%20Lab%209/) |
 | Lab 10 | 2D arrays, nested loops, totals and averages, diagonals | 3 | [Programming Fundamental Lab 10](Programming%20Fundamental%20Lab%2010/) |
-| Lab 11 | Step-by-step calculator: `if-else`, `switch`, `do-while`, functions | 7 | [Programming Fundamental Lab 11](Programming%20Fundamental%20Lab%2011/) |
+| Lab 11 | Strings: `gets` / `puts`, upper-case conversion, character counting, `strlen`, `strcmp`, palindromes | 3 | [Programming Fundamental Lab 11](Programming%20Fundamental%20Lab%2011/) |
+| Lab 12 | Step-by-step calculator: `if-else`, `switch`, `do-while`, functions | 7 | [Programming Fundamental Lab 12](Programming%20Fundamental%20Lab%2012/) |
 
-**Total:** 61 programs across 10 labs.
+**Total:** 64 programs across 11 labs.
 
 ## 📁 Folder Structure
 
@@ -33,6 +34,7 @@ C Lab Tasks/
 ├── Programming Fundamental Lab 9/
 ├── Programming Fundamental Lab 10/
 ├── Programming Fundamental Lab 11/
+├── Programming Fundamental Lab 12/
 └── README.md
 ```
 

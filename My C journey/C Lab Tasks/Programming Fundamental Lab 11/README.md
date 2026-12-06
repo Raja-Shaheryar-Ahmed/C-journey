@@ -1,81 +1,68 @@
 # 🧪 Programming Fundamentals – Lab 11
 
-**Topics:** building a menu-driven calculator step by step: input and output, `if-else`, `switch`, `do-while`, and functions.
+**Topics:** strings in C, `gets` / `puts`, walking through a string until `'\0'`, upper-case conversion with ASCII, character counting, `strlen` and `strcmp`.
 
-## 📋 Steps
+## 📋 Tasks
 
-| Step | File | What it adds |
+| Task | File | What it does |
 |---|---|---|
-| 1 | [step1.c](step1.c) | Adds two fixed numbers |
-| 2 | [step2.c](step2.c) | Reads two numbers and applies `+ - * / %` |
-| 3 | [step3.c](step3.c) | `if-else`: bigger number, even or odd sum, discount on large bills |
-| 4 | [step4.c](step4.c) | `switch` menu with a divide-by-zero check |
-| 5 | [step5.c](step5.c) | `do-while` loop, exit option and a calculation counter |
-| 6 | [step6.c](step6.c) | New options: times table and even/odd (does not compile yet, see below) |
-| 7 | [step7.c](step7.c) | Final version, with each operation in its own function |
+| 1 | [Task_01.c](Task_01.c) | ID card name: length, capital letters and initials |
+| 2 | [Task_02.c](Task_02.c) | Letter counter: vowels, consonants, spaces, digits and words |
+| 3 | [Task_03.c](Task_03.c) | Palindrome game: reverses a word and compares it with the original |
 
-## 📝 Step Details
+## 📝 Task Details
 
-### Step 1 – Fixed Addition
-```text
-250 + 120 = 370
-```
-
-### Step 2 – All Five Operators
-For the input `20` and `6`:
+### Task 1 – Name on the ID Card
+Reads a full name with `gets`, counts its length with a loop (no `strlen`), stores it in capital letters in a second array by subtracting 32 from every small letter, and prints the initials (the first letter and every letter after a space).
 
 ```text
-20 + 6 = 26
-20 - 6 = 14
-20 * 6 = 120
-20 / 6 = 3.33
-20 % 6 = 2
+Enter your full name: ali raza khan
+
+Length: 13 characters
+Name card: ALI RAZA KHAN
+Initials: A.R.K.
 ```
 
-The second number must not be `0` in this step; the check is added in Step 4.
-
-### Step 3 – Decisions
-Prints the sum, which number is bigger and whether the sum is even or odd. A sum of 1000 or more gets a 5% discount.
+### Task 2 – Letter Counter
+Reads a sentence and walks through it until `'\0'`. A capital letter is turned into a small one in a temporary `char` first, so only `a e i o u` need to be checked. The number of words is spaces + 1, assuming single spaces between words.
 
 ```text
-Enter two numbers: 600 500
+Enter a sentence: I have 2 cats and 1 dog
 
-Sum = 1100
-600 is bigger.
-The sum is EVEN.
-Big bill! Give 5% discount: 1045.00
+Vowels: 6
+Consonants: 9
+Spaces: 6
+Digits: 2
+Words: 7
 ```
 
-### Step 4 – Switch Menu
-The user picks Add, Subtract, Multiply or Divide once. Dividing by zero prints `Cannot divide by zero!`.
+### Task 3 – The Palindrome Game
+Reads one word with `scanf("%29s", word)`, finds its length with `strlen`, copies it backwards into a second array, ends that array with `'\0'`, and uses `strcmp` to decide whether the word is a palindrome (`word == rev` would compare addresses, not text).
 
-### Step 5 – Repeating Menu
-The menu repeats until the user enters `0`, then shows how many calculations were done. In this step, entering `0` also prints `Invalid choice, try again.` before exiting.
+```text
+Enter a word: racecar
 
-### Step 6 – More Options
-Adds option 5 (table of a number) and option 6 (even or odd).
+Reversed: racecar
+"racecar" is a PALINDROME.
+```
 
-**Known issue:** the variable `n` is used but never declared, so this file does not compile. Step 7 declares it.
+```text
+Enter a word: hello
 
-### Step 7 – Calculator with Functions
-Functions: `add`, `subtract`, `multiply`, `divide`, `isEven` and `printTable`. Choosing `0` now exits cleanly, and a division by zero is not counted as a calculation.
+Reversed: olleh
+"hello" is NOT a palindrome.
+```
 
-| Choice | Action |
-|---|---|
-| 1 | Add |
-| 2 | Subtract |
-| 3 | Multiply |
-| 4 | Divide |
-| 5 | Table of a number |
-| 6 | Even or odd |
-| 0 | Exit |
+## ⚠️ About `gets`
+
+Tasks 1 and 2 use `gets`, as the lab sheet requires. `gets` does not check the array size, so typing more characters than the array holds (49 for the name, 99 for the sentence) overflows it. GCC warns about this when linking, which is expected. Modern C standards (C11) removed `gets`; `fgets` is the safe replacement.
 
 ## 🚀 How to Run
 
 ```bash
-gcc step7.c -o step7
-./step7          # Linux / macOS
-step7.exe        # Windows
+gcc -Wall -std=c99 Task_01.c -o Task_01
+./Task_01          # Linux / macOS
+Task_01.exe        # Windows
 ```
 
 ## 👤 Author
