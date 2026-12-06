@@ -225,3 +225,18 @@ sort_ascending_bubble.exe        # Windows
 **Raja Shaheryar Ahmed**
 Roll No: P26-0051
 GitHub: [@Raja-Shaheryar-Ahmed](https://github.com/Raja-Shaheryar-Ahmed)
+
+## 📝 Practice Question Bank (180 programs)
+
+Solutions to the *C Arrays Question Bank*, grouped by section. Each file starts with its question text.
+
+| Folder | Questions | Topic |
+|---|---|---|
+| [`1d-arrays/01-basic-1d`](1d-arrays/01-basic-1d/) | Q1–Q20 | Basic 1D Array Concepts |
+| [`1d-arrays/02-intermediate-1d`](1d-arrays/02-intermediate-1d/) | Q21–Q42 | Intermediate 1D Array Problems |
+| [`1d-arrays/03-advanced-1d`](1d-arrays/03-advanced-1d/) | Q43–Q67 | Advanced 1D Array Manipulation |
+| [`1d-arrays/04-passing-arrays-to-functions`](1d-arrays/04-passing-arrays-to-functions/) | Q126–Q160 | Passing 1D Arrays to Functions |
+| [`2d-arrays/01-basic-2d`](2d-arrays/01-basic-2d/) | Q68–Q85 | Basic 2D Array Concepts |
+| [`2d-arrays/02-intermediate-2d`](2d-arrays/02-intermediate-2d/) | Q86–Q105 | Intermediate 2D Array Problems |
+| [`2d-arrays/03-advanced-2d`](2d-arrays/03-advanced-2d/) | Q106–Q125 | Advanced 2D Array Manipulation |
+| [`mixed-challenges`](mixed-challenges/) | Q161–Q180 | Advanced Mixed Array Challenges |
