@@ -15,6 +15,7 @@ Small complete programs that combine several topics from the course. Each projec
 | [Mini Command Interpreter](Mini_Command_Interpreter/) | Type `add`, `divide`, `power` and more, run through a table of function pointers | Function pointers, arrays, strings |
 | [Library Management System](Library_Management_System/) | Books, members, loans and fines, saved to a file | `struct`, file handling, multiple source files |
 | [Dynamic Grade Calculator](Dynamic_Grade_Calculator/) | Grades for any number of subjects, sized at run time | Pointers and `malloc` from `stdlib.h` |
+| [Matrix Operations Menu](Matrix_Operations_Menu/) | Sums, max and min, transpose, search and diagonal on a matrix of any size | 2D arrays, nested loops, `do-while`, `switch` |
 
 **Levels:** ATM, Tic Tac Toe, Student Marks Manager and Quiz Game use only 1D arrays, functions and pointers and are the best place to start. Inventory Management adds text handling, and the Dynamic Contact Manager and Mini Command Interpreter are the most advanced because they use dynamic memory and function pointers. The Library Management System is the project that uses structs, file handling and multiple source files.
 

@@ -9,7 +9,7 @@ My learning journey in **C programming**, from the first `Hello, World!` to poin
 | [C programming](My%20C%20journey/C%20programming/) | Topic-wise practice in 10 topic folders: basics, data types, `if-else`, nested `if-else`, loops, nested loops, `switch`, functions, pointers, arrays | 307 |
 | [C Lab Tasks](My%20C%20journey/C%20Lab%20Tasks/) | Solved Programming Fundamentals lab tasks (Labs 2 to 12), each lab with its own README | 64 |
 | [C Competitive exam questions](My%20C%20journey/C%20Competitive%20exam%20questions/) | Exam-style problems with exact input and output formats, plus longer multi-function problems | 23 |
-| [C projects](My%20C%20journey/C%20projects/) | ATM system, Tic Tac Toe, Student Marks Manager, Quiz Game, Inventory Management, Dynamic Contact Manager, Mini Command Interpreter, Library Management System and a dynamic grade calculator | 9 |
+| [C projects](My%20C%20journey/C%20projects/) | ATM system, Tic Tac Toe, Student Marks Manager, Quiz Game, Inventory Management, Dynamic Contact Manager, Mini Command Interpreter, Library Management System, a dynamic grade calculator and a Matrix Operations Menu | 10 |
 
 ## 🗺️ Topics Covered
 
@@ -22,7 +22,7 @@ My learning journey in **C programming**, from the first `Hello, World!` to poin
 | Functions | `C programming/08-functions`, Labs 7 and 12 |
 | Strings | Lab 11 |
 | Pointers and pass by reference | `C programming/09-pointers`, Lab 8 |
-| Arrays, searching and sorting | `C programming/10-arrays`, Labs 9 and 10 |
+| Arrays, searching and sorting | `C programming/10-arrays`, Labs 9 and 10, [`C projects/Matrix_Operations_Menu`](My%20C%20journey/C%20projects/Matrix_Operations_Menu/) |
 | Putting it all together | `C projects`, `C Competitive exam questions` |
 | Dynamic memory (`malloc`, `realloc`, `free`) | `C projects/Dynamic_Contact_Manager`, [`C projects/Dynamic_Grade_Calculator`](My%20C%20journey/C%20projects/Dynamic_Grade_Calculator/) |
 | Structures and file handling | [`C projects/Library_Management_System`](My%20C%20journey/C%20projects/Library_Management_System/) |
