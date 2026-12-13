@@ -2,6 +2,10 @@
 
 Repeating work with `for` and `while` loops. Most programs here take an integer and process it digit by digit, using `% 10` to get the last digit and `/ 10` to remove it. They also cover running sums, factorials, and the Fibonacci series.
 
+## 🧩 Single-Loop Practice (105 problems)
+
+[`single-loop-practice`](single-loop-practice/) holds 105 graded problems (Easy to Hard, plus bonus challenges) that use exactly one loop each: counting, sums, digits, primes, streaks, sentinels and menus. See its README for the level index.
+
 ## 📁 Programs
 
 | File | Description | Loop Used |

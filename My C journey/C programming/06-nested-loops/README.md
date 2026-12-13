@@ -2,6 +2,10 @@
 
 Pattern printing with loops inside loops. The **outer loop** controls the rows, the **inner loops** control what is printed in each row, and a `printf("\n")` after the inner loops moves to the next line. Most programs take `n` from the user and draw a shape of that size.
 
+## 🧩 Nested Versions of Single-Loop Problems
+
+[`nested-versions`](nested-versions/) holds nine problems from the single-loop practice set (primes, digit counting, digital root and more) solved the natural way with an inner loop inside an outer loop.
+
 ## 📁 Programs
 
 | File | Pattern | Input |
