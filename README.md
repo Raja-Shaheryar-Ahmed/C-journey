@@ -18,7 +18,7 @@ My learning journey in **C programming**, from the first `Hello, World!` to poin
 | Variables, data types, type casting, `printf` / `scanf` | `C programming/01-basics`, `02-data-types`, Labs 2 and 3 |
 | Conditional statements | `C programming/03-if-else`, `04-nested-if-else`, Lab 4 |
 | `switch` statements | `C programming/07-switch-case` |
-| Loops and patterns | `C programming/05-loops`, [`05-loops/single-loop-practice`](My%20C%20journey/C%20programming/05-loops/single-loop-practice/), `06-nested-loops`, [`06-nested-loops/nested-versions`](My%20C%20journey/C%20programming/06-nested-loops/nested-versions/), Labs 5 and 6 |
+| Loops and patterns | [`C programming/05-loops/single-loop-practice`](My%20C%20journey/C%20programming/05-loops/single-loop-practice/), `06-nested-loops`, [`06-nested-loops/nested-versions`](My%20C%20journey/C%20programming/06-nested-loops/nested-versions/), Labs 5 and 6 |
 | Functions | `C programming/08-functions`, Labs 7 and 12 |
 | Strings | `C programming/11-strings`, Lab 11 |
 | Pointers and pass by reference | `C programming/09-pointers`, Lab 8 |

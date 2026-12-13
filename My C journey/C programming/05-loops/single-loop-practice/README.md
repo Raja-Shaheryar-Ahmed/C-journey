@@ -1,9 +1,10 @@
-# Single-Loop Practice (105 problems)
+# Single-Loop Practice (115 programs)
 
-Problems from the *Single-Loop Programming Mastery* practice guide. Each solution uses only variables, arithmetic, `if / else` and a single `for`, `while` or `do-while` loop (plus `break` and `continue`). There are no arrays, functions, pointers or **nested loops**.
+This folder holds every single-loop program: the first classic programs plus 105 problems from the *Single-Loop Programming Mastery* practice guide. Each solution uses only variables, arithmetic, `if / else` and a single `for`, `while` or `do-while` loop (plus `break` and `continue`). There are no arrays, functions, pointers or **nested loops**.
 
 | Folder | Problems | Focus | Programs |
 |---|:---:|---|:---:|
+| [`00-classic-programs`](00-classic-programs/) | - | First loop programs: digits, factorials, Fibonacci, palindromes | 10 |
 | [`01-easy`](01-easy/) | #1–#20 | Learn the mechanics: loop start, condition, update, counters and simple accumulators. | 20 |
 | [`02-easy-plus`](02-easy-plus/) | #21–#40 | Conditional loop logic: min and max, counting by type, divisors and basic digit work. | 20 |
 | [`03-medium`](03-medium/) | #41–#65 | Numbers and digits: primes, perfect and Armstrong numbers, palindromes, frequencies and sentinels. | 25 |
