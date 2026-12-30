@@ -20,9 +20,11 @@
 int main(void) {
     int target, x, count = 0;
     long long total = 0;
+    printf("Enter the target sum: ");
     scanf("%d", &target);
 
     while (total < target) {         // keep reading until we reach the target
+        printf("Enter a number: ");
         scanf("%d", &x);
         total += x;
         count++;                      // this number was needed

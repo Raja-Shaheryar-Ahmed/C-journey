@@ -16,9 +16,11 @@
 int main(void) {
     int n;
     double x, sum = 0;        // double so that decimals are allowed
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%lf", &x);     // %lf reads a double
         sum += x;
     }

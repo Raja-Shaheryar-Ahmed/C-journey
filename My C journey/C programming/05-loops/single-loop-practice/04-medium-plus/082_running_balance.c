@@ -21,9 +21,11 @@ int main(void) {
     int x;
     long long balance = 0;
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         balance += x;      // adding a negative number subtracts automatically
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

@@ -23,15 +23,19 @@ int main(void) {
     int choice, a, b;
 
     do {
+        printf("Choice (1 add, 2 subtract, 3 multiply, 4 exit): ");
         scanf("%d", &choice);          // read the menu choice
 
         if (choice == 1) {
+            printf("Enter a and b: ");
             scanf("%d %d", &a, &b);
             printf("%d\n", a + b);
         } else if (choice == 2) {
+            printf("Enter a and b: ");
             scanf("%d %d", &a, &b);
             printf("%d\n", a - b);
         } else if (choice == 3) {
+            printf("Enter a and b: ");
             scanf("%d %d", &a, &b);
             printf("%d\n", a * b);
         } else if (choice != 4) {

@@ -18,6 +18,7 @@
 
 int main(void) {
     int n, steps = 0;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // Outer loop: repeat until only one digit is left.

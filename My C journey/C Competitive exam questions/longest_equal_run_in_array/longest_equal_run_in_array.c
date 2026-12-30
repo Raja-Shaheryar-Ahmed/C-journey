@@ -5,9 +5,11 @@ int main() {
     int a[1000];
     int run = 1, best = 1, bestValue;
 
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (i = 0; i < n; i++) {
+        printf("Enter value %d: ", i+1);
         scanf("%d", &a[i]);
     }
 

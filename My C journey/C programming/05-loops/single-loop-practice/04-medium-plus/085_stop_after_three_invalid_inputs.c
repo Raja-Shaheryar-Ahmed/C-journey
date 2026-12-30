@@ -20,6 +20,7 @@ int main(void) {
     int password = 1234, attempt, tries = 0, granted = 0;
 
     while (tries < 3) {               // at most three attempts
+        printf("Enter your attempt: ");
         scanf("%d", &attempt);
         tries++;
 

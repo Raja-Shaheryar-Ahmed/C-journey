@@ -5,6 +5,7 @@ int main() {
     long long amount, count = 0;
     int i;
 
+    printf("Enter amount: ");
     scanf("%lld", &amount);
 
     // Always take as many of the biggest coin as possible

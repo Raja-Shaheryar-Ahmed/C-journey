@@ -17,9 +17,11 @@
 
 int main(void) {
     int n, x, pos = 0, neg = 0, zero = 0;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
         if (x > 0) {
             pos++;

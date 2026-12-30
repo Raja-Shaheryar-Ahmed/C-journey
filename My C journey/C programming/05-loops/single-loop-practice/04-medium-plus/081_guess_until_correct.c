@@ -21,6 +21,7 @@
 int main(void) {
     int secret = 42, guess;
 
+    printf("Enter your guess: ");
     scanf("%d", &guess);
     while (guess != secret) {         // keep going until the guess is right
         if (guess < secret) {
@@ -28,6 +29,7 @@ int main(void) {
         } else {
             printf("Too high\n");
         }
+        printf("Enter your guess: ");
         scanf("%d", &guess);          // ask for the next guess
     }
 

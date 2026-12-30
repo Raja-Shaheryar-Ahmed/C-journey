@@ -25,12 +25,15 @@ int main(void) {
     long long balance = 1000;
 
     do {
+        printf("Command (1 deposit, 2 withdraw, 3 balance, 4 exit): ");
         scanf("%d", &command);
 
         if (command == 1) {
+            printf("Enter amount: ");
             scanf("%d", &amount);
             balance += amount;                // deposit, no output
         } else if (command == 2) {
+            printf("Enter amount: ");
             scanf("%d", &amount);
             if (amount > balance) {
                 printf("Insufficient funds\n");

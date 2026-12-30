@@ -18,6 +18,7 @@
 
 int main(void) {
     int n;
+    printf("Enter n: ");
     scanf("%d", &n);
 
     // Start at 1, keep going while i <= n, add 1 each time.

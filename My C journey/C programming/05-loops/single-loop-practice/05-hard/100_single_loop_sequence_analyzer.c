@@ -37,6 +37,7 @@ int main(void) {
     int increasing = 0, decreasing = 0, equal = 0;
     long long sum = 0;
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         count++;
@@ -72,6 +73,7 @@ int main(void) {
         }
 
         prev = x;
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

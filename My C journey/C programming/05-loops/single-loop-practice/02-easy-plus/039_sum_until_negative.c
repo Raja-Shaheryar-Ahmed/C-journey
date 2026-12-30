@@ -20,9 +20,11 @@ int main(void) {
     int x;
     long long sum = 0;
 
+    printf("Enter a number (negative to stop): ");
     scanf("%d", &x);
     while (x >= 0) {          // keep going while the number is NOT negative
         sum += x;
+        printf("Enter a number (negative to stop): ");
         scanf("%d", &x);
     }
 

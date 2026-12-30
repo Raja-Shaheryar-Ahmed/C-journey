@@ -21,6 +21,7 @@
 int main(void) {
     int x, a = 0, b = 0, count = 0;   // a, b = the two previous values
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (a != 0 && b < a && b < x) {   // b is lower than both neighbours
@@ -28,6 +29,7 @@ int main(void) {
         }
         a = b;
         b = x;
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

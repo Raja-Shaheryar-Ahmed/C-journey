@@ -20,7 +20,9 @@
 int main(void) {
     int x, prev, diff, best = 0;
 
+    printf("Enter a number: ");
     scanf("%d", &prev);               // the first value only starts the chain
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         diff = x - prev;
@@ -31,6 +33,7 @@ int main(void) {
             best = diff;
         }
         prev = x;
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

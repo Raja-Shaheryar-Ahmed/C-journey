@@ -18,11 +18,13 @@
 
 int main(void) {
     int n, count = 0;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     // Outer loop: read the N numbers.
     for (int i = 0; i < n; i++) {
         int x;
+        printf("Enter value %d: ", i+1);
         scanf("%d", &x);
 
         // Inner loop: count the digits of x.

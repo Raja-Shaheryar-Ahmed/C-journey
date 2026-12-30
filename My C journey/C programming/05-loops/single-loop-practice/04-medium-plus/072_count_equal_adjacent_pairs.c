@@ -15,9 +15,11 @@
 
 int main(void) {
     int n, x, prev = 0, count = 0;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
         if (i > 1 && x == prev) {  // i > 1: the first number has no neighbour
             count++;

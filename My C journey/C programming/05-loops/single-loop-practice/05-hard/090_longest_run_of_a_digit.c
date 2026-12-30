@@ -15,6 +15,7 @@
 
 int main(void) {
     int n, digit, prev, run = 1, best = 1;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     prev = n % 10;            // start with the last digit

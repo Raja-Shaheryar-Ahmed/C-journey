@@ -16,6 +16,7 @@
 
 int main(void) {
     int n, temp, first, count = 0;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // Pass 1: find the first digit (work on a copy).

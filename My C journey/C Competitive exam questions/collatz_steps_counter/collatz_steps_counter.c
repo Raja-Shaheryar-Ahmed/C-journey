@@ -4,6 +4,7 @@ int main() {
     long long n, peak;
     int steps = 0;
 
+    printf("Enter a number: ");
     scanf("%lld", &n);
     peak = n;
 

@@ -26,6 +26,7 @@ int main(void) {
     int x, count = 0, min = 0, max = 0;
     double sum = 0;
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (count == 0) {
@@ -41,6 +42,7 @@ int main(void) {
         }
         sum += x;
         count++;
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

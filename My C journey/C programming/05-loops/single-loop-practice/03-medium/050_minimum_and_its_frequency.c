@@ -16,13 +16,16 @@
 
 int main(void) {
     int n, x, min, freq;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
+    printf("Enter value 1: ");
     scanf("%d", &x);
     min = x;
     freq = 1;
 
     for (int i = 2; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
         if (x < min) {
             min = x;

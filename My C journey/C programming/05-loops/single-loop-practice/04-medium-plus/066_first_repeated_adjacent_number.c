@@ -21,6 +21,7 @@
 int main(void) {
     int x, prev = 0, result = -1;    // prev = 0 means "no previous value yet"
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (x == prev) {
@@ -28,6 +29,7 @@ int main(void) {
             break;            // stop reading, we have our answer
         }
         prev = x;
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

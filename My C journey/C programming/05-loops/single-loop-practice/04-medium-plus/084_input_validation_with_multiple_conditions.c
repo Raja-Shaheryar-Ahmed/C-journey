@@ -19,6 +19,7 @@ int main(void) {
     int percent;
 
     do {
+        printf("Enter a percentage (0-100): ");
         scanf("%d", &percent);
     } while (percent < 0 || percent > 100);   // repeat when out of range
 

@@ -20,10 +20,12 @@ int main(void) {
     double x, sum = 0;
     int count = 0;
 
+    printf("Enter a number (-1 to stop): ");
     scanf("%lf", &x);
     while (x != -1) {         // -1 is the sentinel
         sum += x;
         count++;              // we need the count to divide by
+        printf("Enter a number (-1 to stop): ");
         scanf("%lf", &x);
     }
 

@@ -16,9 +16,11 @@
 
 int main(void) {
     int n, x, last = 0, found = 0;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
         if (x > 0) {
             last = x;      // overwrite: a later positive replaces the old one

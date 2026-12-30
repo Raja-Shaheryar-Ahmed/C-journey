@@ -19,6 +19,7 @@ int main(void) {
     int length;
 
     do {
+        printf("Enter the password length (at least 8): ");
         scanf("%d", &length);
     } while (length < 8);     // too short? ask again
 

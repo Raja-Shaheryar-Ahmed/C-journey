@@ -14,6 +14,7 @@
 
 int main(void) {
     int n, digit, max = 0;    // 0 is safe: every digit is at least 0
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     while (n > 0) {

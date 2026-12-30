@@ -22,12 +22,14 @@
 int main(void) {
     int x, prev = 0, count = 0;   // prev = 0 means "no previous value yet"
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (x == prev) {          // same as the value just before it?
             count++;
         }
         prev = x;                 // remember this value for the next round
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

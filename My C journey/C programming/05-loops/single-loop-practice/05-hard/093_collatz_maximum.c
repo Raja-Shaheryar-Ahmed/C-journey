@@ -15,6 +15,7 @@
 
 int main(void) {
     long long n, max;
+    printf("Enter a number: ");
     scanf("%lld", &n);
 
     max = n;                          // the starting value counts too

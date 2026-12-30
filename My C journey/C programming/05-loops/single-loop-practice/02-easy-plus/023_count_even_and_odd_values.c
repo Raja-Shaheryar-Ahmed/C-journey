@@ -16,9 +16,11 @@
 
 int main(void) {
     int n, x, even = 0, odd = 0;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
         if (x % 2 == 0) {
             even++;

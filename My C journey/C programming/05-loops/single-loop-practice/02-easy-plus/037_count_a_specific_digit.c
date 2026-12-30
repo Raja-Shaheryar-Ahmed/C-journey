@@ -15,6 +15,7 @@
 
 int main(void) {
     int n, target, count = 0;
+    printf("Enter a number and the digit to count: ");
     scanf("%d %d", &n, &target);
 
     while (n > 0) {

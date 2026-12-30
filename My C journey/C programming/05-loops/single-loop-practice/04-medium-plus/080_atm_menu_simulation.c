@@ -27,13 +27,16 @@ int main(void) {
     long long balance = 1000;         // starting balance
 
     do {
+        printf("Choice (1 balance, 2 deposit, 3 withdraw, 4 exit): ");
         scanf("%d", &choice);
 
         if (choice == 1) {
+            printf("Enter amount: ");
             scanf("%d", &amount);
             balance += amount;
             printf("%lld\n", balance);
         } else if (choice == 2) {
+            printf("Enter amount: ");
             scanf("%d", &amount);
             if (amount <= balance) {
                 balance -= amount;

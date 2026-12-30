@@ -5,9 +5,11 @@ int main() {
     long long s, a[1000];
     int count = 0;
 
+    printf("Enter array size and target sum: ");
     scanf("%d %lld", &n, &s);
 
     for (i = 0; i < n; i++) {
+        printf("Enter value %d: ", i+1);
         scanf("%lld", &a[i]);
     }
 

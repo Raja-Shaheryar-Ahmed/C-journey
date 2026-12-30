@@ -15,9 +15,11 @@
 
 int main(void) {
     int n, x, count = 0;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
         if (x > 0 && x % 3 == 0) {    // BOTH conditions must be true
             count++;

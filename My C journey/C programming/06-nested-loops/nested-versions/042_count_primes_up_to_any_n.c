@@ -18,6 +18,7 @@
 
 int main(void) {
     int n, count = 0;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // Outer loop: visit every candidate from 2 to n.

@@ -16,6 +16,7 @@
 
 int main(void) {
     int n;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // Subtract 10 until fewer than 10 remain.

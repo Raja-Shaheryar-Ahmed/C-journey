@@ -5,12 +5,14 @@ int main(){
 	printf("\nBranch A sales (row 1 = Cakes, row 2 = Breads):\n");
 	for(i=0;i<2;i++){
 		for(j=0;j<3;j++){
+			printf("Branch A, row %d, column %d: ", i+1, j+1);
 			scanf("%d",&shopA[i][j]);
 		}
 	}
 	printf("\nBranch B sales (row 1 = Cakes, row 2 = Breads):\n");
 	for(i=0;i<2;i++){
 		for(j=0;j<3;j++){
+			printf("Branch B, row %d, column %d: ", i+1, j+1);
 			scanf("%d",&shopB[i][j]);
 		}
 	}

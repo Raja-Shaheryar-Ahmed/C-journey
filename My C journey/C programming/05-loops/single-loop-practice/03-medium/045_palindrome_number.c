@@ -15,6 +15,7 @@
 int main(void) {
     int n, temp;
     long long rev = 0;
+    printf("Enter a positive integer: ");
     scanf("%d", &n);
 
     temp = n;                 // keep the original for the final comparison

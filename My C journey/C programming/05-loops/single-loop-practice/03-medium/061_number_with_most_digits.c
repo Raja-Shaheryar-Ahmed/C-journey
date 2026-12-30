@@ -17,9 +17,11 @@
 
 int main(void) {
     int n, x, digits, best = 0, bestDigits = 0;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
 
         // Count the digits using comparisons (no inner loop needed).

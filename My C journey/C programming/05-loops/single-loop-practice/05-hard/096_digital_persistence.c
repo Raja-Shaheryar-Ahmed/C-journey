@@ -17,6 +17,7 @@
 int main(void) {
     long long n, rest, product = 1;
     int steps = 0;
+    printf("Enter a number: ");
     scanf("%lld", &n);
 
     rest = n;

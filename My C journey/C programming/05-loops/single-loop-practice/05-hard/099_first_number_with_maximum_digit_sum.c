@@ -23,9 +23,11 @@
 
 int main(void) {
     int n, x, sum, best = 0, bestSum = -1;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
 
         // Four-digit arithmetic: no inner loop required.

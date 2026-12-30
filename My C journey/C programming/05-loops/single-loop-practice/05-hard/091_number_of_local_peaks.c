@@ -22,6 +22,7 @@ int main(void) {
     int x, a = 0, b = 0, count = 0;
     // a = value two steps back, b = value one step back (0 means "none yet")
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         // b is the MIDDLE value; its successor (x) has just arrived.
@@ -30,6 +31,7 @@ int main(void) {
         }
         a = b;                // slide the window forward
         b = x;
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

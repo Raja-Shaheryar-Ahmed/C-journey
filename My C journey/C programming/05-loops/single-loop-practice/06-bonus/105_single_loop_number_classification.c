@@ -28,6 +28,7 @@ int main(void) {
     int largest = 0, smallest = 9;    // safe starting values for digits 0-9
     int even = 0, odd = 0, zeros = 0;
     long long product = 1;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // A single pass: every statistic is updated for each digit.

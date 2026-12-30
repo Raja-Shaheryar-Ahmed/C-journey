@@ -15,6 +15,7 @@
 int main(void) {
     int n;
     long long sum = 0;
+    printf("Enter n: ");
     scanf("%d", &n);
 
     for (long long i = 1; i <= n; i++) {

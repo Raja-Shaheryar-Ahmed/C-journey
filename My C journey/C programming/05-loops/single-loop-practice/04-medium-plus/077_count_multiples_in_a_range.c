@@ -14,6 +14,7 @@
 
 int main(void) {
     int a, b, k, count = 0;
+    printf("Enter a, b and k: ");
     scanf("%d %d %d", &a, &b, &k);
 
     for (int i = a; i <= b; i++) {

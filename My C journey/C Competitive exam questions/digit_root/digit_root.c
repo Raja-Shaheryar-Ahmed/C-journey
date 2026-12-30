@@ -3,6 +3,7 @@
 int main() {
     long long n;
 
+    printf("Enter a number: ");
     scanf("%lld", &n);
 
     // Keep adding the digits until only one digit is left

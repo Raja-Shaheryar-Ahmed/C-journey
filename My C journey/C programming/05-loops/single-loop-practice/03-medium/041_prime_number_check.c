@@ -14,6 +14,7 @@
 
 int main(void) {
     int n, isPrime = 1;       // 1 = "yes, prime so far"
+    printf("Enter a positive integer: ");
     scanf("%d", &n);
 
     if (n < 2) {

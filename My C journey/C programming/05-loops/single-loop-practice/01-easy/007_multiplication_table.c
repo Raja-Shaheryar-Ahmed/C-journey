@@ -24,6 +24,7 @@
 
 int main(void) {
     int n;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // The loop always runs exactly 10 times: i = 1, 2, ..., 10.

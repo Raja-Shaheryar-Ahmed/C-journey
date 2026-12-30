@@ -17,6 +17,7 @@
 int main(void) {
     long long n;
     int evenSteps = 0, oddSteps = 0;
+    printf("Enter a number: ");
     scanf("%lld", &n);
 
     while (n != 1) {

@@ -15,6 +15,7 @@
 
 int main(void) {
     int n, answer;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     answer = n;               // default: n is prime, so it is its own divisor

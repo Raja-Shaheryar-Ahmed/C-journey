@@ -17,6 +17,7 @@
 int main(void) {
     long long n;              // values can grow large, so use long long
     int steps = 0;
+    printf("Enter a number: ");
     scanf("%lld", &n);
 
     while (n != 1) {

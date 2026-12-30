@@ -17,9 +17,11 @@
 int main(void) {
     int n, x, parity, prevParity = 0, ok = 1;
     int i = 1;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     while (i <= n) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
 
         if (x % 2 == 0) {

@@ -15,6 +15,7 @@
 int main(void) {
     int n;
     long long product = 1;    // product accumulators start at 1
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     while (n > 0) {

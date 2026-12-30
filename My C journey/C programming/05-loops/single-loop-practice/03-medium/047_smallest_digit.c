@@ -14,6 +14,7 @@
 
 int main(void) {
     int n, digit, min = 9;    // 9 is the largest possible digit
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     while (n > 0) {

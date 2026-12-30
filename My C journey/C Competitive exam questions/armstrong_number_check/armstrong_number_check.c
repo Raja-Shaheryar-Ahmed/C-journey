@@ -4,6 +4,7 @@ int main() {
     long long n, temp, total = 0;
     int digits = 0, i;
 
+    printf("Enter a number: ");
     scanf("%lld", &n);
 
     // Count the digits (0 has one digit)

@@ -17,6 +17,7 @@ int main(void) {
 
     // Exactly 5 repetitions: i = 1, 2, 3, 4, 5.
     for (int i = 1; i <= 5; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);      // reuse the same variable for every input
         sum += x;
     }

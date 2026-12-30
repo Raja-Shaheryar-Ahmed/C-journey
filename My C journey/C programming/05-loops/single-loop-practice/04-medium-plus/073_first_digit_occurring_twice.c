@@ -16,6 +16,7 @@
 
 int main(void) {
     int n, digit, bit, seen = 0, found = 0, repeated = 0;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // "seen" is a memory board stored in ONE number.

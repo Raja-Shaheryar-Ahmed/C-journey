@@ -15,6 +15,7 @@
 
 int main(void) {
     int n;
+    printf("Enter n: ");
     scanf("%d", &n);
 
     // Keep going as long as the current value is at least 1.

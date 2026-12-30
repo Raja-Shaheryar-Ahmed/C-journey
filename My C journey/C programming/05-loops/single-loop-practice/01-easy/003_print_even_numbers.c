@@ -14,6 +14,7 @@
 
 int main(void) {
     int n;
+    printf("Enter n: ");
     scanf("%d", &n);
 
     // The first even number is 2, and each next one is 2 bigger.

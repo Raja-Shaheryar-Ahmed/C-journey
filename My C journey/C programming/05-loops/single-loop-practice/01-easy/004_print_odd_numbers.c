@@ -14,6 +14,7 @@
 
 int main(void) {
     int n;
+    printf("Enter n: ");
     scanf("%d", &n);
 
     // Odd numbers start at 1 and go up by 2 each step.

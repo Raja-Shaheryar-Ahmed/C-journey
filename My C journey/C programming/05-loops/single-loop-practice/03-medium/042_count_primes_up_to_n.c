@@ -16,6 +16,7 @@
 
 int main(void) {
     int n, count = 0;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     for (int i = 2; i <= n; i++) {

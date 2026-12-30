@@ -4,6 +4,7 @@ int main() {
     long long n, temp, rev = 0;
     int negative = 0;
 
+    printf("Enter a number: ");
     scanf("%lld", &n);
 
     if (n < 0) {

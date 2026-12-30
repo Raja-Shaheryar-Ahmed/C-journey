@@ -22,11 +22,13 @@ int main(void) {
 
     // Step 1: keep asking until N is between 1 and 50.
     do {
+        printf("Enter the number of scores (1-50): ");
         scanf("%d", &n);
     } while (n < 1 || n > 50);
 
     // Step 2: read exactly N scores.
     for (int i = 1; i <= n; i++) {
+        printf("Enter score %d: ", i);
         scanf("%d", &score);
         if (score >= 60) {
             passed++;

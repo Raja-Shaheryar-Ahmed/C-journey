@@ -23,6 +23,7 @@
 int main(void) {
     int x, current = 0, longest = 0;
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (x > 0) {
@@ -33,6 +34,7 @@ int main(void) {
         } else {
             current = 0;            // a non-positive number breaks the streak
         }
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

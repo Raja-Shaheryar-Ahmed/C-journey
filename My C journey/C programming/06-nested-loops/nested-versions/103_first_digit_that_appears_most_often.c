@@ -18,6 +18,7 @@
 
 int main(void) {
     int n, bestDigit = 0, bestCount = 0;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // Outer loop: try each digit from 0 to 9 (smallest first).

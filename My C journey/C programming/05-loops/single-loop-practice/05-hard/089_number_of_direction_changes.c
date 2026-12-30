@@ -26,6 +26,7 @@ int main(void) {
     int dir = 0;         // 1 = last real move was up, -1 = down, 0 = none yet
     int newDir, changes = 0;
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (prev != 0) {         // there is a previous number to compare with
@@ -45,6 +46,7 @@ int main(void) {
             }
         }
         prev = x;
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

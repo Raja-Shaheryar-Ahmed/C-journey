@@ -19,11 +19,13 @@
 int main(void) {
     int x, count = 0;
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (x > 0) {          // only positive numbers are counted
             count++;
         }
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

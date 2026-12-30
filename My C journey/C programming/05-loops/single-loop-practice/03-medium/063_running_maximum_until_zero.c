@@ -19,11 +19,13 @@
 int main(void) {
     int x, max = 0;           // safe start: all real inputs are positive
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (x > max) {
             max = x;
         }
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

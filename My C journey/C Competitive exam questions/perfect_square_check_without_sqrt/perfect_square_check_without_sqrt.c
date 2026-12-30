@@ -3,6 +3,7 @@
 int main() {
     long long n, i;
 
+    printf("Enter a number: ");
     scanf("%lld", &n);
 
     // Try i = 0, 1, 2, ... until i*i reaches or passes n

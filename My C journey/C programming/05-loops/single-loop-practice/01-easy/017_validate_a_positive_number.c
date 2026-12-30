@@ -22,6 +22,7 @@ int main(void) {
     // A do-while always runs its body at least once,
     // which is perfect for "ask first, check afterwards".
     do {
+        printf("Enter a positive integer: ");
         scanf("%d", &x);
     } while (x <= 0);         // repeat while the value is INVALID
 

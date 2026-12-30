@@ -14,6 +14,7 @@
 
 int main(void) {
     int n, count = 0;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     while (n > 0) {

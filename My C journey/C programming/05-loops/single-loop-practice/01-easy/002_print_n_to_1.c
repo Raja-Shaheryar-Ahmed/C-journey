@@ -18,6 +18,7 @@
 
 int main(void) {
     int n;
+    printf("Enter n: ");
     scanf("%d", &n);
 
     // Start at n, keep going while i >= 1, subtract 1 each time.

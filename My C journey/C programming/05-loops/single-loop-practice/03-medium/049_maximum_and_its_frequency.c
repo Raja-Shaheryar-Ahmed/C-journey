@@ -16,13 +16,16 @@
 
 int main(void) {
     int n, x, max, freq;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
+    printf("Enter value 1: ");
     scanf("%d", &x);
     max = x;
     freq = 1;                 // the first number has been seen once
 
     for (int i = 2; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
         if (x > max) {
             max = x;          // new champion: restart the count

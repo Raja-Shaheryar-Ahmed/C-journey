@@ -15,6 +15,7 @@
 
 int main(void) {
     int n;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // Take away 2 again and again. What is left must be 0 or 1.

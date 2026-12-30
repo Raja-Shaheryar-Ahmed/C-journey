@@ -18,8 +18,10 @@
 int main(void) {
     int x;
 
+    printf("Enter a number (a multiple of 7 to stop): ");
     scanf("%d", &x);
     while (x % 7 != 0) {      // keep reading while it is NOT a multiple of 7
+        printf("Enter a number (a multiple of 7 to stop): ");
         scanf("%d", &x);
     }
 

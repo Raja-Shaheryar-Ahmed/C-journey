@@ -20,6 +20,7 @@ int main(void) {
     int c0 = 0, c1 = 0, c2 = 0, c3 = 0, c4 = 0;
     int c5 = 0, c6 = 0, c7 = 0, c8 = 0, c9 = 0;
     int best, bestDigit;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // ONE pass over the digits: add 1 to the matching counter.

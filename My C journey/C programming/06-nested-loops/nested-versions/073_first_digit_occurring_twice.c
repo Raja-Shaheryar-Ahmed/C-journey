@@ -18,6 +18,7 @@
 
 int main(void) {
     int n;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     int rest = n;               // digits still to scan (right to left)

@@ -14,6 +14,7 @@
 
 int main(void) {
     int a, b;
+    printf("Enter a and b: ");
     scanf("%d %d", &a, &b);
 
     // Start at a and stop after b (inclusive).

@@ -15,6 +15,7 @@
 int main(void) {
     int n;
     long long fact = 1;       // a product accumulator starts at 1, NOT 0
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     for (int i = 2; i <= n; i++) {

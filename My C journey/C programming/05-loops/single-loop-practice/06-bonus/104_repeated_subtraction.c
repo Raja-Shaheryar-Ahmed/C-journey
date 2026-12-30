@@ -15,6 +15,7 @@
 
 int main(void) {
     int a, b;
+    printf("Enter a and b: ");
     scanf("%d %d", &a, &b);
 
     while (a != b) {          // stop when both values are equal

@@ -24,6 +24,7 @@
 int main(void) {
     int x, prev = 0, current = 0, longest = 0;
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (current > 0 && x > prev) {
@@ -37,6 +38,7 @@ int main(void) {
         }
 
         prev = x;
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

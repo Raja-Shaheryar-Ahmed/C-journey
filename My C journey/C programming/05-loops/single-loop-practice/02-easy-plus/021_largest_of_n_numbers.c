@@ -15,12 +15,15 @@
 
 int main(void) {
     int n, x, max;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
+    printf("Enter value 1: ");
     scanf("%d", &x);          // the first number is our first "best so far"
     max = x;
 
     for (int i = 2; i <= n; i++) {   // start at 2: one number is already read
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
         if (x > max) {
             max = x;          // found a new champion

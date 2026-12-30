@@ -21,11 +21,13 @@ int main(void) {
     int x;
     long long sum = 0;
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);
     while (x != 0) {
         if (x > 0) {          // ignore negative numbers
             sum += x;
         }
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);
     }
 

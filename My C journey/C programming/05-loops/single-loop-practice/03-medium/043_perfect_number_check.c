@@ -16,6 +16,7 @@
 int main(void) {
     int n;
     long long sum = 0;
+    printf("Enter a positive integer: ");
     scanf("%d", &n);
 
     // A proper divisor is never bigger than n / 2.

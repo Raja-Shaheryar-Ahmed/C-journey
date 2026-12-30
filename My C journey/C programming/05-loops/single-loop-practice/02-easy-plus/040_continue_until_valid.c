@@ -20,6 +20,7 @@ int main(void) {
     int x;
 
     do {
+        printf("Enter a number (1-100): ");
         scanf("%d", &x);
     } while (x < 1 || x > 100);   // invalid if too small OR too large
 

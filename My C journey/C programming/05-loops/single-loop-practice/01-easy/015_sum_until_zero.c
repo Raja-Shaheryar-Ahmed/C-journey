@@ -20,9 +20,11 @@ int main(void) {
     int x;
     long long sum = 0;
 
+    printf("Enter a number (0 to stop): ");
     scanf("%d", &x);          // read the FIRST value before the loop
     while (x != 0) {          // 0 is the sentinel that stops us
         sum += x;
+        printf("Enter a number (0 to stop): ");
         scanf("%d", &x);      // read the NEXT value at the end of the loop
     }
 

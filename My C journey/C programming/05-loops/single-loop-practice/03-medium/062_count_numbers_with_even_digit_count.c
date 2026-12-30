@@ -16,9 +16,11 @@
 
 int main(void) {
     int n, x, digits, count = 0;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {
+        printf("Enter value %d: ", i);
         scanf("%d", &x);
 
         // Work out how many digits x has.

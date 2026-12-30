@@ -14,6 +14,7 @@
 
 int main(void) {
     int n;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // Chop off the last digit until only one digit is left.

@@ -7,6 +7,7 @@ char composite[MAX + 1];
 int main() {
     int n, i, j, count = 0;
 
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // Sieve of Eratosthenes: cross out multiples of each prime

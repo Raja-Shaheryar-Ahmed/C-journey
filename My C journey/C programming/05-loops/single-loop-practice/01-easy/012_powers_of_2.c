@@ -15,6 +15,7 @@
 int main(void) {
     int n;
     long long power = 1;      // 2^0 = 1, we double it before printing
+    printf("Enter n: ");
     scanf("%d", &n);
 
     for (int i = 1; i <= n; i++) {

@@ -14,6 +14,7 @@
 
 int main(void) {
     int n, count = 0;
+    printf("Enter a number: ");
     scanf("%d", &n);
 
     // Any divisor of n lies between 1 and n, so test every candidate.

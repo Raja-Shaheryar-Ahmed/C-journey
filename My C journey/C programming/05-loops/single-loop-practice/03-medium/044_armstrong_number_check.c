@@ -14,6 +14,7 @@
 
 int main(void) {
     int n, temp, digit, sum = 0;
+    printf("Enter a positive integer: ");
     scanf("%d", &n);
 
     temp = n;                 // work on a COPY so n stays available

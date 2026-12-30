@@ -22,6 +22,7 @@ int main(void) {
     int x, prevZero = 0;      // prevZero: was the previous number a zero?
     long long sum = 0;
 
+    printf("Enter a number (two zeros in a row to stop): ");
     scanf("%d", &x);
     while (!(x == 0 && prevZero == 1)) {      // stop on a zero after a zero
         if (x == 0) {
@@ -30,6 +31,7 @@ int main(void) {
             prevZero = 0;
             sum += x;
         }
+        printf("Enter a number (two zeros in a row to stop): ");
         scanf("%d", &x);
     }
 

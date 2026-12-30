@@ -25,11 +25,13 @@
 
 int main(void) {
     int n, best = 0, bestSum = -1;
+    printf("Enter how many numbers: ");
     scanf("%d", &n);
 
     // Outer loop: read the N numbers (any size that fits in an int).
     for (int i = 0; i < n; i++) {
         int x;
+        printf("Enter value %d: ", i+1);
         scanf("%d", &x);
 
         // Inner loop: add up the digits of x.
